@@ -1,83 +1,65 @@
 <!doctype html>
-<html>
-    <head>
-        <title>《诺亚的困境》开发日志#2：编程回顾</title>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link href="../../src/output.css" rel="stylesheet">
-    </head>
-    <body class="bg-stone-800">
-    <div class="container py-16 px-4">
-        <h1 class="text-5xl font-bold text-center text-slate-50">
-            
-            Blog by Guanpeng Chen
-            
-        </h1>
-    </div>
-    
-    
+<html lang="zh-CN">
+<head>
+  <title>《诺亚的困境》开发日志#2：编程回顾</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="/css/site.css" rel="stylesheet">
+</head>
+<body class="bg-stone-800 hover-pop">
+<div class="container py-16 px-4">
+  <h1 class="text-5xl font-bold text-center text-slate-50">
+    Blog by Guanpeng Chen
+  </h1>
+</div>
 
-    
-    <!--Social Icons-->
-    <div class="container">
-    <div class="flex justify-center space-x-4">
-
+<!--Social Icons-->
+<div class="container">
+    <div class="social-links flex justify-center space-x-4">
         <!--Douban-->
-        <a href ="https://www.douban.com/people/cevia/" target="_blank">
-            <img class="size-8" src="/images/douban.png">
+        <a href="https://www.douban.com/people/cevia/" target="_blank">
+            <img class="size-8" src="/images/douban.png" alt="Douban">
         </a>
-
         <!--Mastodon-->
-        <a href ="https://mstdn.jp/@undercurrent" target="_blank">
-            <img class="size-8" src="/images/mastodon.png">
+        <a href="https://mstdn.jp/@undercurrent" target="_blank">
+            <img class="size-8" src="/images/mastodon.png" alt="Mastodon">
         </a>
-
-        <!--Youtube-->
-        <a href ="https://www.youtube.com/@cguanpeng" target="_blank">
-            <img class="size-8" src="/images/youtube.png">
+        <!--YouTube-->
+        <a href="https://www.youtube.com/@cguanpeng" target="_blank">
+            <img class="size-8" src="/images/youtube.png" alt="YouTube">
         </a>
-
         <!--Steam-->
         <a href="https://store.steampowered.com/developer/cguanpeng" target="_blank">
-            <img class="size-8" src="/images/steam.png">
+            <img class="size-8" src="/images/steam.png" alt="Steam">
         </a>
-
         <!--itch-->
-        <a href ="https://undercurrent.itch.io/" target="_blank">
-            <img class="size-8" src="/images/itch.png">
+        <a href="https://undercurrent.itch.io/" target="_blank">
+            <img class="size-8" src="/images/itch.png" alt="itch">
         </a>
-
     </div>
 </div>
 
 
-    <!--Nav Buttons-->
-    <div class="flex justify-center pt-8">
-        <a href="/zh">
-            <button class="text-gray-400 hover:text-white border-2 border-gray-600 hover:bg-gray-600 font-medium rounded-lg text-sm px-5 py-2.5 text-center me-2 mb-2">
-                游戏
-            </button>
-        </a>
-        <a href="/blog-zh">
-            <button class="text-gray-400 hover:text-white border-2 border-gray-600 hover:bg-gray-600 font-medium rounded-lg text-sm px-5 py-2.5 text-center me-2 mb-2">
-                博客
-            </button>
-        </a>
-    </div>
-    
+<!--Nav Buttons-->
+<div class="flex justify-center pt-8">
+    <a href="/zh" class="inline-block no-underline text-gray-400 hover:text-white border-2 border-gray-600 hover:bg-gray-600 font-medium rounded-lg text-sm px-5 py-2.5 text-center me-2 mb-2">
+    游戏
+</a>
 
-    
-    
-    <main class="relative mx-auto min-h-[calc(100%-9rem)] max-w-3xl px-8">
-        <div class="container py-8 px-4">
-            <hr class="bg-slate-50 border-1">
-            <div class="py-12 px-4">
-                
-                <h3 class="mb-1 text-3xl font-semibold text-slate-50">《诺亚的困境》开发日志#2：编程回顾</h3>
-                
-                <time class="py-2 mb-2 text-lg font-normal leading-none text-gray-500">Apr 15, 2025</time>
-                <div class="text-slate-50 px-4 pb-4 pt-8">
-                    <p>在上一篇开发日志的结尾我说争取4月更新下一篇，没想到我真的4月更新下一篇了，只不过是2025年的4月…… 好吧，距离上一篇开发日志已经过去了整整一年，可以说是在<a href="https://store.steampowered.com/app/2775160/">《诺亚的困境》</a>所有内容做完以后我才终于有了时间继续写，也可以说是因为在开发的过程中，迭代的速度非常快以至于没法在途中停下来总结任何东西——今天做出的决定，很可能第二天就会被推翻。总之，现在在游戏做完后发售前的这一小段时间里，我将会趁热打铁，尝试把《诺亚》的开发日志系列补完。
+    <a href="/blog-zh" class="inline-block no-underline text-gray-400 hover:text-white border-2 border-gray-600 hover:bg-gray-600 font-medium rounded-lg text-sm px-5 py-2.5 text-center me-2 mb-2">
+    博客
+</a>
+
+</div>
+
+<main class="relative mx-auto min-h-[calc(100%-9rem)] max-w-3xl px-8">
+    <div class="container py-8 px-4">
+        <hr class="bg-slate-50 border-1">
+        <div class="py-12 px-4">
+            <h3 class="mb-1 text-3xl font-semibold text-slate-50">《诺亚的困境》开发日志#2：编程回顾</h3>
+            <time class="py-2 mb-2 text-lg font-normal leading-none text-gray-500">Apr 15, 2025</time>
+            <div class="text-slate-50 px-4 pb-4 pt-8">
+                <p>在上一篇开发日志的结尾我说争取4月更新下一篇，没想到我真的4月更新下一篇了，只不过是2025年的4月…… 好吧，距离上一篇开发日志已经过去了整整一年，可以说是在<a href="https://store.steampowered.com/app/2775160/">《诺亚的困境》</a>所有内容做完以后我才终于有了时间继续写，也可以说是因为在开发的过程中，迭代的速度非常快以至于没法在途中停下来总结任何东西——今天做出的决定，很可能第二天就会被推翻。总之，现在在游戏做完后发售前的这一小段时间里，我将会趁热打铁，尝试把《诺亚》的开发日志系列补完。
 <br><br>
 第二篇开发日志首先想聊聊编程方面。在制作《诺亚》的过程中，并没有遇到什么值得拿出来单独说的技术上的挑战，所以这篇文章将会从一个宏观角度来进行编程上的总结与回顾。
 <br><br></p>
@@ -168,20 +150,26 @@
 <p>GP</p>
 <p>2025.4.15</p>
 
-                </div>
             </div>
-            <hr class="bg-slate-50 border-1">
         </div>
-    </main>
-    
-    
-    </body>
-    <footer class="footer">
+        <hr class="bg-slate-50 border-1">
+    </div>
+</main>
+
+
+<footer class="footer">
     <div class="container">
-        <p class="text-center pt-6 pb-8 mb-4 text-base font-normal text-gray-500">
+        <p class="text-center pt-6 pb-2 text-base font-normal text-gray-500">
             © 2020-2026 Guanpeng Chen. All rights reserved.
+        </p>
+        <!--Visit counter: invisible until the count arrives-->
+        <p class="flex justify-center items-center gap-1.5 pb-8 mb-4 text-sm text-gray-500" data-visits="" style="visibility: hidden">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+            <span>自2026年12月以来访问 <span data-visits-count="">…</span> 次</span>
         </p>
     </div>
 </footer>
 
+<script src="/js/visits.js" defer=""></script>
+</body>
 </html>
