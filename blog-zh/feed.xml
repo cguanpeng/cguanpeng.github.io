@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
+  <title>博客 — Guanpeng Chen</title>
+  <subtitle>陈冠鹏的独立游戏开发日志与随笔。</subtitle>
+  <id>https://cguanpeng.com/blog-zh/</id>
+  <link href="https://cguanpeng.com/blog-zh/"/>
+  <link rel="self" href="https://cguanpeng.com/blog-zh/feed.xml"/>
+  <author><name>Guanpeng Chen</name></author>
+  <updated>2026-01-06T00:00:00.000Z</updated>
+  <entry>
+    <title>2025年终总结：人生的容错率</title>
+    <link href="https://cguanpeng.com/blog-zh/year-2025/"/>
+    <id>https://cguanpeng.com/blog-zh/year-2025/</id>
+    <updated>2026-01-06T00:00:00.000Z</updated>
+    <summary>全职做独立游戏两年过去了，如果说去年还可以靠着刚开始的冲劲盲目地相信，那么今年就是彻底认清现实的一年。这个现实有好有坏：好的是原来人不上班、负收入两年…</summary>
+  </entry>
+  <entry>
+    <title>《诺亚的困境》开发日志#5：海上的百年孤独</title>
+    <link href="https://cguanpeng.com/blog-zh/noah-5/"/>
+    <id>https://cguanpeng.com/blog-zh/noah-5/</id>
+    <updated>2025-07-25T00:00:00.000Z</updated>
+    <summary>这是《诺亚的困境》开发日志系列的最后一篇，将会围绕游戏的美术和世界观展开。因为这款游戏本身并不涉及明显的故事情节，所以可以不用担心剧透放心阅读。《诺亚…</summary>
+  </entry>
+  <entry>
+    <title>《诺亚的困境》开发日志#4：氛围与声音</title>
+    <link href="https://cguanpeng.com/blog-zh/noah-4/"/>
+    <id>https://cguanpeng.com/blog-zh/noah-4/</id>
+    <updated>2025-07-10T00:00:00.000Z</updated>
+    <summary>在这一篇开发日志里我会分享一些自己对于音效的看法，以及聊一聊我是怎么完成《诺亚的困境》的音乐部分的。本文虽然隶属于开发日志系列，但也可以说是目前我对于…</summary>
+  </entry>
+  <entry>
+    <title>《诺亚的困境》开发日志#3：设计回顾</title>
+    <link href="https://cguanpeng.com/blog-zh/noah-3/"/>
+    <id>https://cguanpeng.com/blog-zh/noah-3/</id>
+    <updated>2025-05-01T00:00:00.000Z</updated>
+    <summary>要怎么样去设计一款游戏？如果从一张完全空白的画布出发，这个过程将会异常艰难，好比美术老师叫你用尽全力去画一张好画，但是却不告诉你要画什么，要你自由发挥…</summary>
+  </entry>
+  <entry>
+    <title>《诺亚的困境》开发日志#2：编程回顾</title>
+    <link href="https://cguanpeng.com/blog-zh/noah-2/"/>
+    <id>https://cguanpeng.com/blog-zh/noah-2/</id>
+    <updated>2025-04-15T00:00:00.000Z</updated>
+    <summary>在上一篇开发日志的结尾我说争取4月更新下一篇，没想到我真的4月更新下一篇了，只不过是2025年的4月………</summary>
+  </entry>
+  <entry>
+    <title>2024年终总结：追梦如耕种</title>
+    <link href="https://cguanpeng.com/blog-zh/year-2024/"/>
+    <id>https://cguanpeng.com/blog-zh/year-2024/</id>
+    <updated>2025-01-03T00:00:00.000Z</updated>
+    <summary>难以想象过去的整整一年，我每天不是为了升学考试，也不是为了资本家老板的梦想醒来，而是为了去做自己真正喜欢并认为有意义的事…</summary>
+  </entry>
+  <entry>
+    <title>《诺亚的困境》开发日志#1：数独与方舟</title>
+    <link href="https://cguanpeng.com/blog-zh/noah-1/"/>
+    <id>https://cguanpeng.com/blog-zh/noah-1/</id>
+    <updated>2024-03-01T00:00:00.000Z</updated>
+    <summary>如果说我的第一款独立游戏《空箱》诞生于最原始的创作冲动，那么我的第二款游戏《诺亚的困境》则是一个更为深思熟虑的决定。从最初的想法浮现到正式立项，跨越了…</summary>
+  </entry>
+</feed>

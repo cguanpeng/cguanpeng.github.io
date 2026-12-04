@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ja">
+  <title>ブログ — Guanpeng Chen</title>
+  <subtitle>陳冠鵬によるインディーゲーム開発日誌。</subtitle>
+  <id>https://cguanpeng.com/blog-ja/</id>
+  <link href="https://cguanpeng.com/blog-ja/"/>
+  <link rel="self" href="https://cguanpeng.com/blog-ja/feed.xml"/>
+  <author><name>Guanpeng Chen</name></author>
+  <updated>2026-01-01T00:00:00.000Z</updated>
+  <entry>
+    <title>2025年振り返り＆これから</title>
+    <link href="https://cguanpeng.com/blog-ja/year-2025/"/>
+    <id>https://cguanpeng.com/blog-ja/year-2025/</id>
+    <updated>2026-01-01T00:00:00.000Z</updated>
+    <summary>一年半をかけて『ノアのジレンマ』というゲームを完成させた Tokyo Game Dungeon 8 に出展した（『ノアのジレンマ』）…</summary>
+  </entry>
+  <entry>
+    <title>2025年12月ゲーム開発月報</title>
+    <link href="https://cguanpeng.com/blog-ja/2025-12/"/>
+    <id>https://cguanpeng.com/blog-ja/2025-12/</id>
+    <updated>2025-12-31T00:00:00.000Z</updated>
+    <summary>体感的にはあっという間に年末になっちゃったけど、よく考えたら2025年は本当にたくさんなことをしたな。今年の振り返りは別途書きたいので、今回はその辺の話を…</summary>
+  </entry>
+  <entry>
+    <title>2025年11月ゲーム開発月報（新作情報解禁！）</title>
+    <link href="https://cguanpeng.com/blog-ja/2025-11/"/>
+    <id>https://cguanpeng.com/blog-ja/2025-11/</id>
+    <updated>2025-12-01T00:00:00.000Z</updated>
+    <summary>11月22日に僕の新作ビジュアルノベル『忘れられた氷菓を求めて』のSteamストアページがようやく公開された！…</summary>
+  </entry>
+  <entry>
+    <title>2025年10月ゲーム開発月報</title>
+    <link href="https://cguanpeng.com/blog-ja/2025-10/"/>
+    <id>https://cguanpeng.com/blog-ja/2025-10/</id>
+    <updated>2025-11-01T00:00:00.000Z</updated>
+    <summary>10月の前半は実家に帰ったため、ゲーム開発は全然できてなかった。やろうと思ってたタスクいくつかを用意したものの、やっぱり実家の居心地が良すぎて、戻った途…</summary>
+  </entry>
+  <entry>
+    <title>2025年9月ゲーム開発月報</title>
+    <link href="https://cguanpeng.com/blog-ja/2025-9/"/>
+    <id>https://cguanpeng.com/blog-ja/2025-9/</id>
+    <updated>2025-10-01T00:00:00.000Z</updated>
+    <summary>9月中旬までひたすらDraknek New Voices Puzzle GrantのためのDEMOを作っていて、締め切りの前に無事提出できた。この応募作を含め、実はいま三つの未公開新作を…</summary>
+  </entry>
+  <entry>
+    <title>2025年8月ゲーム開発月報</title>
+    <link href="https://cguanpeng.com/blog-ja/2025-8/"/>
+    <id>https://cguanpeng.com/blog-ja/2025-8/</id>
+    <updated>2025-09-01T00:00:00.000Z</updated>
+    <summary>8月のはじまりは三度目のGMTKゲームジャム。今年のお題は「Loop」で、「ナラティブ」という採点のカテゴリーも新設されたので、自分に相性がいいナラティブ方向…</summary>
+  </entry>
+  <entry>
+    <title>2025年7月ゲーム開発月報</title>
+    <link href="https://cguanpeng.com/blog-ja/2025-7/"/>
+    <id>https://cguanpeng.com/blog-ja/2025-7/</id>
+    <updated>2025-08-01T00:00:00.000Z</updated>
+    <summary>7月24日に『ノアのジレンマ』がNintendo Switchにて配信開始！初めてのコンソールリリースなので、何が起きるか全然予想できなかった。一週間が過ぎた今、ようや…</summary>
+  </entry>
+  <entry>
+    <title>2025年6月ゲーム開発月報</title>
+    <link href="https://cguanpeng.com/blog-ja/2025-6/"/>
+    <id>https://cguanpeng.com/blog-ja/2025-6/</id>
+    <updated>2025-07-01T00:00:00.000Z</updated>
+    <summary>今月メインの仕事は、『ノアのジレンマ』をNintendo Switchに移植することだ。Unityを使っているので、コード自体を大きく変更する必要はなく、主にUI、文言、そ…</summary>
+  </entry>
+  <entry>
+    <title>2025年5月ゲーム開発月報（新作リリース！）</title>
+    <link href="https://cguanpeng.com/blog-ja/2025-5/"/>
+    <id>https://cguanpeng.com/blog-ja/2025-5/</id>
+    <updated>2025-06-01T00:00:00.000Z</updated>
+    <summary>一年半にわたるフルタイム開発を経て、5年ぶりの二本目のゲーム作品『ノアのジレンマ』が2025年5月16日にSteamでリリースされました！…</summary>
+  </entry>
+  <entry>
+    <title>2025年4月ゲーム開発月報</title>
+    <link href="https://cguanpeng.com/blog-ja/2025-4/"/>
+    <id>https://cguanpeng.com/blog-ja/2025-4/</id>
+    <updated>2025-05-01T00:00:00.000Z</updated>
+    <summary>4月の上旬にSNSの力でプレイテスター11人を集めた。無償でやってくれる方もいたけど、『ノアのジレンマ』をクリアするには10時間以上かかってもおかしくないので…</summary>
+  </entry>
+  <entry>
+    <title>2025年3月ゲーム開発月報</title>
+    <link href="https://cguanpeng.com/blog-ja/2025-3/"/>
+    <id>https://cguanpeng.com/blog-ja/2025-3/</id>
+    <updated>2025-04-01T00:00:00.000Z</updated>
+    <summary>今月のGDCで行われたIGFとGDCAの授賞式（英語）を見た。ほぼスキップなしで見終わったのは今回が初めてで、今まで一番制作と内容のクオリティが高いIGFとGDCA授…</summary>
+  </entry>
+  <entry>
+    <title>2025年2月ゲーム開発月報</title>
+    <link href="https://cguanpeng.com/blog-ja/2025-2/"/>
+    <id>https://cguanpeng.com/blog-ja/2025-2/</id>
+    <updated>2025-03-01T00:00:00.000Z</updated>
+    <summary>2月は予想通り、新作『ノアのジレンマ』の試遊版リリースとコントローラー対応、Steam Next Festの準備と宣伝でいままでの開発期間中で一番忙しい日々を過ごして…</summary>
+  </entry>
+  <entry>
+    <title>2025年1月ゲーム開発月報</title>
+    <link href="https://cguanpeng.com/blog-ja/2025-1/"/>
+    <id>https://cguanpeng.com/blog-ja/2025-1/</id>
+    <updated>2025-02-01T00:00:00.000Z</updated>
+    <summary>はじめまして、日本在住のインディーゲーム開発者GP（名前の略をあだ名として使われている）です。2025年から本格的にブログを書こうと決めました。まずは月報の…</summary>
+  </entry>
+</feed>

@@ -4,6 +4,21 @@
   <title>《诺亚的困境》开发日志#3：设计回顾</title>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="要怎么样去设计一款游戏？如果从一张完全空白的画布出发，这个过程将会异常艰难，好比美术老师叫你用尽全力去画一张好画，但是却不告诉你要画什么，要你自由发挥…">
+  <link rel="canonical" href="https://cguanpeng.com/blog-zh/noah-3/">
+  <meta property="og:site_name" content="Guanpeng Chen">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:url" content="https://cguanpeng.com/blog-zh/noah-3/">
+  <meta property="og:title" content="《诺亚的困境》开发日志#3：设计回顾">
+  <meta property="og:description" content="要怎么样去设计一款游戏？如果从一张完全空白的画布出发，这个过程将会异常艰难，好比美术老师叫你用尽全力去画一张好画，但是却不告诉你要画什么，要你自由发挥…">
+  <meta property="og:image" content="https://cguanpeng.com/img/4xC_8_MmhR-1200.jpeg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="alternate" type="application/atom+xml" title="博客 — Guanpeng Chen" href="/blog-zh/feed.xml">
+  <link href="/fonts/noto.css" rel="stylesheet">
   <link href="/css/site.css" rel="stylesheet">
 </head>
 <body class="bg-stone-800 hover-pop">
@@ -57,7 +72,7 @@
         <hr class="bg-slate-50 border-1">
         <div class="py-12 px-4">
             <h3 class="mb-1 text-3xl font-semibold text-slate-50">《诺亚的困境》开发日志#3：设计回顾</h3>
-            <time class="py-2 mb-2 text-lg font-normal leading-none text-gray-500">May 1, 2025</time>
+            <p class="py-2 mb-2 text-lg font-normal leading-none text-gray-400"><time>May 1, 2025</time> · 阅读约 11 分钟</p>
             <div class="text-slate-50 px-4 pb-4 pt-8">
                 <p>要怎么样去设计一款游戏？如果从一张完全空白的画布出发，这个过程将会异常艰难，好比美术老师叫你用尽全力去画一张好画，但是却不告诉你要画什么，要你自由发挥。然而只要有了任何一点限制，你就可以围绕它展开想象，在一个既定的空间里展开设计，而这种设计也将可以很好地被评判。这种限制在做游戏时最常以“类型”的形态出现。做不同类型的游戏，相当于将自己置身于不同的限制之中，去解答不同类型游戏所呈现的设计问题。当然，如果不想从既存的类型入手，另一种常见的设计方法便是自我设限。这个限制可以是任何东西，比如“3个月内能做完的游戏”，比如“只有声音没有画面的游戏”，又比如“基于数独的规则与体验延伸出的游戏”。而这最后一个限制，正是<a href="https://store.steampowered.com/app/2775160/">《诺亚的困境》</a>诞生并成长为现在样子所经历的一切设计的开端。
 <br><br>
@@ -163,6 +178,16 @@
             </div>
         </div>
         <hr class="bg-slate-50 border-1">
+        <nav class="grid gap-6 sm:grid-cols-2 px-4 pt-10" aria-label="博客">
+            <a class="post-nav" href="/blog-zh/noah-2/">
+                <span class="text-sm text-gray-400">← 上一篇</span>
+                <span class="text-slate-50">《诺亚的困境》开发日志#2：编程回顾</span>
+            </a>
+            <a class="post-nav sm:text-right sm:items-end" href="/blog-zh/noah-4/">
+                <span class="text-sm text-gray-400">下一篇 →</span>
+                <span class="text-slate-50">《诺亚的困境》开发日志#4：氛围与声音</span>
+            </a>
+        </nav>
     </div>
 </main>
 
@@ -170,16 +195,23 @@
 <footer class="footer">
     <div class="container">
         <p class="text-center pt-6 pb-2 text-base font-normal text-gray-500">
-            © 2020-2026 Guanpeng Chen. All rights reserved.
+            © 2016-2026 Guanpeng Chen. All rights reserved.
         </p>
         <!--Visit counter: invisible until the count arrives-->
-        <p class="flex justify-center items-center gap-1.5 pb-8 mb-4 text-sm text-gray-500" data-visits="" style="visibility: hidden">
+        <p class="flex justify-center items-center gap-1.5 pb-8 mb-4 text-sm text-gray-500" data-visits="" data-other="{n} visits since December 2026" data-one="{n} visit since December 2026" style="visibility: hidden">
             <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"></path><circle cx="12" cy="12" r="3"></circle></svg>
-            <span>自2026年12月以来访问 <span data-visits-count="">…</span> 次</span>
+            <span data-visits-text="">…</span>
         </p>
     </div>
 </footer>
 
+<!--Back to top: appears once the page is scrolled (src/client/top.js)-->
+<button type="button" class="to-top" data-to-top="" aria-label="返回顶部" title="返回顶部" hidden="">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 14.5l6-6 6 6"></path></svg>
+</button>
 <script src="/js/visits.js" defer=""></script>
+<script src="/js/top.js" defer=""></script>
+<!--GoatCounter analytics (ignores localhost)-->
+<script data-goatcounter="https://cguanpeng.goatcounter.com/count" async="" src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

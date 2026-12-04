@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <title>Blog — Guanpeng Chen</title>
+  <subtitle>Devlogs and notes on making indie games, by Guanpeng Chen.</subtitle>
+  <id>https://cguanpeng.com/blog/</id>
+  <link href="https://cguanpeng.com/blog/"/>
+  <link rel="self" href="https://cguanpeng.com/blog/feed.xml"/>
+  <author><name>Guanpeng Chen</name></author>
+  <updated>2025-01-30T00:00:00.000Z</updated>
+  <entry>
+    <title>A Brief History of Noah&#39;s Dilemma So Far</title>
+    <link href="https://cguanpeng.com/blog/noah-brief-history/"/>
+    <id>https://cguanpeng.com/blog/noah-brief-history/</id>
+    <updated>2025-01-30T00:00:00.000Z</updated>
+    <summary>The prototype of Noah&#39;s Dilemma was made back in 2021, right after I wrapped up my previous game. I wanted to create something less narrative…</summary>
+  </entry>
+  <entry>
+    <title>The Dilemma of Writing a Devlog</title>
+    <link href="https://cguanpeng.com/blog/devlog-dilemma/"/>
+    <id>https://cguanpeng.com/blog/devlog-dilemma/</id>
+    <updated>2025-01-29T00:00:00.000Z</updated>
+    <summary>I tried and failed many times to write a devlog for my game Noah&#39;s Dilemma. That is mainly because I realized this too late: most players only read…</summary>
+  </entry>
+</feed>

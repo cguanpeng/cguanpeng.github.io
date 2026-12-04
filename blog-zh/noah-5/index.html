@@ -4,6 +4,21 @@
   <title>《诺亚的困境》开发日志#5：海上的百年孤独</title>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="这是《诺亚的困境》开发日志系列的最后一篇，将会围绕游戏的美术和世界观展开。因为这款游戏本身并不涉及明显的故事情节，所以可以不用担心剧透放心阅读。《诺亚…">
+  <link rel="canonical" href="https://cguanpeng.com/blog-zh/noah-5/">
+  <meta property="og:site_name" content="Guanpeng Chen">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:url" content="https://cguanpeng.com/blog-zh/noah-5/">
+  <meta property="og:title" content="《诺亚的困境》开发日志#5：海上的百年孤独">
+  <meta property="og:description" content="这是《诺亚的困境》开发日志系列的最后一篇，将会围绕游戏的美术和世界观展开。因为这款游戏本身并不涉及明显的故事情节，所以可以不用担心剧透放心阅读。《诺亚…">
+  <meta property="og:image" content="https://cguanpeng.com/img/qcBDPeNtik-1200.jpeg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="alternate" type="application/atom+xml" title="博客 — Guanpeng Chen" href="/blog-zh/feed.xml">
+  <link href="/fonts/noto.css" rel="stylesheet">
   <link href="/css/site.css" rel="stylesheet">
 </head>
 <body class="bg-stone-800 hover-pop">
@@ -57,7 +72,7 @@
         <hr class="bg-slate-50 border-1">
         <div class="py-12 px-4">
             <h3 class="mb-1 text-3xl font-semibold text-slate-50">《诺亚的困境》开发日志#5：海上的百年孤独</h3>
-            <time class="py-2 mb-2 text-lg font-normal leading-none text-gray-500">Jul 25, 2025</time>
+            <p class="py-2 mb-2 text-lg font-normal leading-none text-gray-400"><time>Jul 25, 2025</time> · 阅读约 7 分钟</p>
             <div class="text-slate-50 px-4 pb-4 pt-8">
                 <p>这是《诺亚的困境》开发日志系列的最后一篇，将会围绕游戏的美术和世界观展开。因为这款游戏本身并不涉及明显的故事情节，所以可以不用担心剧透放心阅读。《诺亚的困境》（Noah’s Dilemma）已于7月24日正式上线Nintendo Switch，如果你对游戏最终成品的样子感兴趣，欢迎在Switch或者Steam上购买支持，谢谢。
 <br><br></p>
@@ -119,6 +134,16 @@ GP</p>
             </div>
         </div>
         <hr class="bg-slate-50 border-1">
+        <nav class="grid gap-6 sm:grid-cols-2 px-4 pt-10" aria-label="博客">
+            <a class="post-nav" href="/blog-zh/noah-4/">
+                <span class="text-sm text-gray-400">← 上一篇</span>
+                <span class="text-slate-50">《诺亚的困境》开发日志#4：氛围与声音</span>
+            </a>
+            <a class="post-nav sm:text-right sm:items-end" href="/blog-zh/year-2025/">
+                <span class="text-sm text-gray-400">下一篇 →</span>
+                <span class="text-slate-50">2025年终总结：人生的容错率</span>
+            </a>
+        </nav>
     </div>
 </main>
 
@@ -126,16 +151,23 @@ GP</p>
 <footer class="footer">
     <div class="container">
         <p class="text-center pt-6 pb-2 text-base font-normal text-gray-500">
-            © 2020-2026 Guanpeng Chen. All rights reserved.
+            © 2016-2026 Guanpeng Chen. All rights reserved.
         </p>
         <!--Visit counter: invisible until the count arrives-->
-        <p class="flex justify-center items-center gap-1.5 pb-8 mb-4 text-sm text-gray-500" data-visits="" style="visibility: hidden">
+        <p class="flex justify-center items-center gap-1.5 pb-8 mb-4 text-sm text-gray-500" data-visits="" data-other="{n} visits since December 2026" data-one="{n} visit since December 2026" style="visibility: hidden">
             <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"></path><circle cx="12" cy="12" r="3"></circle></svg>
-            <span>自2026年12月以来访问 <span data-visits-count="">…</span> 次</span>
+            <span data-visits-text="">…</span>
         </p>
     </div>
 </footer>
 
+<!--Back to top: appears once the page is scrolled (src/client/top.js)-->
+<button type="button" class="to-top" data-to-top="" aria-label="返回顶部" title="返回顶部" hidden="">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 14.5l6-6 6 6"></path></svg>
+</button>
 <script src="/js/visits.js" defer=""></script>
+<script src="/js/top.js" defer=""></script>
+<!--GoatCounter analytics (ignores localhost)-->
+<script data-goatcounter="https://cguanpeng.goatcounter.com/count" async="" src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

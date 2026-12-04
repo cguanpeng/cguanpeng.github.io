@@ -4,6 +4,21 @@
   <title>A Brief History of Noah's Dilemma So Far</title>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The prototype of Noah&#39;s Dilemma was made back in 2021, right after I wrapped up my previous game. I wanted to create something less narrative…">
+  <link rel="canonical" href="https://cguanpeng.com/blog/noah-brief-history/">
+  <meta property="og:site_name" content="Guanpeng Chen">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://cguanpeng.com/blog/noah-brief-history/">
+  <meta property="og:title" content="A Brief History of Noah&#39;s Dilemma So Far">
+  <meta property="og:description" content="The prototype of Noah&#39;s Dilemma was made back in 2021, right after I wrapped up my previous game. I wanted to create something less narrative…">
+  <meta property="og:image" content="https://cguanpeng.com/img/ghQcrqTZBL-1200.jpeg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="alternate" type="application/atom+xml" title="Blog — Guanpeng Chen" href="/blog/feed.xml">
+  <link href="/fonts/noto.css" rel="stylesheet">
   <link href="/css/site.css" rel="stylesheet">
 </head>
 <body class="bg-stone-800 hover-pop">
@@ -57,7 +72,7 @@
         <hr class="bg-slate-50 border-1">
         <div class="py-12 px-4">
             <h3 class="mb-1 text-3xl font-semibold text-slate-50">A Brief History of Noah's Dilemma So Far</h3>
-            <time class="py-2 mb-2 text-lg font-normal leading-none text-gray-500">Jan 30, 2025</time>
+            <p class="py-2 mb-2 text-lg font-normal leading-none text-gray-400"><time>Jan 30, 2025</time> · 3 min read</p>
             <div class="text-slate-50 px-4 pb-4 pt-8">
                 <p>The prototype of <a href="https://store.steampowered.com/app/2775160/">Noah's Dilemma</a> was made back in 2021, right after I wrapped up <a href="https://store.steampowered.com/app/761350/">my previous game</a>. I wanted to create something less narrative-focused, and in my search for the core gameplay, I discovered that Sudoku was a lesser-explored genre when it came to premium games. So I built a prototype with an adapted Sudoku ruleset and managed to fit it into a Noah’s Ark-themed world.
 <br><br>
@@ -87,6 +102,12 @@ Anyway, before this post gets any longer, I’ll wrap it up here. See you all—
             </div>
         </div>
         <hr class="bg-slate-50 border-1">
+        <nav class="grid gap-6 sm:grid-cols-2 px-4 pt-10" aria-label="Blog">
+            <a class="post-nav" href="/blog/devlog-dilemma/">
+                <span class="text-sm text-gray-400">← Previous post</span>
+                <span class="text-slate-50">The Dilemma of Writing a Devlog</span>
+            </a>
+        </nav>
     </div>
 </main>
 
@@ -94,16 +115,23 @@ Anyway, before this post gets any longer, I’ll wrap it up here. See you all—
 <footer class="footer">
     <div class="container">
         <p class="text-center pt-6 pb-2 text-base font-normal text-gray-500">
-            © 2020-2026 Guanpeng Chen. All rights reserved.
+            © 2016-2026 Guanpeng Chen. All rights reserved.
         </p>
         <!--Visit counter: invisible until the count arrives-->
-        <p class="flex justify-center items-center gap-1.5 pb-8 mb-4 text-sm text-gray-500" data-visits="" style="visibility: hidden">
+        <p class="flex justify-center items-center gap-1.5 pb-8 mb-4 text-sm text-gray-500" data-visits="" data-other="{n} visits since December 2026" data-one="{n} visit since December 2026" style="visibility: hidden">
             <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"></path><circle cx="12" cy="12" r="3"></circle></svg>
-            <span><span data-visits-count="">…</span> visits since December 2026</span>
+            <span data-visits-text="">…</span>
         </p>
     </div>
 </footer>
 
+<!--Back to top: appears once the page is scrolled (src/client/top.js)-->
+<button type="button" class="to-top" data-to-top="" aria-label="Back to top" title="Back to top" hidden="">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 14.5l6-6 6 6"></path></svg>
+</button>
 <script src="/js/visits.js" defer=""></script>
+<script src="/js/top.js" defer=""></script>
+<!--GoatCounter analytics (ignores localhost)-->
+<script data-goatcounter="https://cguanpeng.goatcounter.com/count" async="" src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
