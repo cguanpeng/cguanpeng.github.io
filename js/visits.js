@@ -5,7 +5,9 @@
 (() => {
   const box = document.querySelector("[data-visits]");
   if (!box) return;
-  fetch("https://cguanpeng.goatcounter.com/counter/TOTAL.json")
+  // TOTAL needs a start date: without one GoatCounter answers 0 (its default range left out the
+  // site's first days). data-since comes from site.visits.since.
+  fetch(`https://cguanpeng.goatcounter.com/counter/TOTAL.json?start=${box.dataset.since}`)
     .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
     .then(({ count }) => {
       const n = Number(String(count).replace(/\D/g, "")); // GoatCounter sends a formatted string
