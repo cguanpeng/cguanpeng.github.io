@@ -1,5 +1,6 @@
 // Games page: screenshot pages (swipe, mouse drag, arrows), enlarged screenshots, and trailers
 // played from the key art. Markup: src/_includes/partials/game-entry.liquid and src/pages/games.liquid.
+// The same pager turns the pages of "My games" at the end of blog posts (partials/game-strip.liquid).
 // Styles: the "Games page media" section of src/styles/site.css.
 (() => {
   const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -84,6 +85,18 @@
     track.addEventListener("pointerup", endDrag);
     track.addEventListener("pointercancel", endDrag);
   }
+
+  // Releasing a mouse drag doesn't click what's under the pointer (a screenshot, or a game's link).
+  document.addEventListener(
+    "click",
+    (e) => {
+      if (suppressClick && e.target.closest("[data-track]")) {
+        e.preventDefault();
+        e.stopPropagation();
+      }
+    },
+    true,
+  );
 
   /* ---------- Enlarged view (screenshots and trailers) ---------- */
 
@@ -175,16 +188,6 @@
     frame.append(video);
   }
 
-  document.addEventListener(
-    "click",
-    (e) => {
-      if (suppressClick && e.target.closest("[data-track]")) {
-        e.preventDefault();
-        e.stopPropagation();
-      }
-    },
-    true,
-  );
   document.addEventListener("click", (e) => {
     if (dialog.open) return;
     const shot = e.target.closest("[data-zoom]");

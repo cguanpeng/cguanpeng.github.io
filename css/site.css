@@ -1761,6 +1761,22 @@ html:has(.lightbox[open]) {
     --pop-scale: 1.04;
     --pop-turn: 0.6deg;
 }
+/* "My games" at the end of blog posts: pages of two key art buttons in the screenshot pager. */
+.games-page {
+    flex: 0 0 100%;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-content: start;
+    gap: 1rem;
+    scroll-snap-align: start;
+}
+.games-page a {
+    display: block;
+}
+.hover-pop .games-page a {
+    --pop-scale: 1.04;
+    --pop-turn: 0.6deg;
+}
 @media (max-width: 639px) {
     .more-games {
         grid-template-columns: repeat(2, minmax(0, 1fr));
