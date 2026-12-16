@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ja">
   <title>ブログ — Guanpeng Chen</title>
-  <subtitle>陳冠鵬によるインディーゲーム開発日誌。</subtitle>
+  <subtitle>Guanpeng Chenによるインディーゲーム開発日誌。</subtitle>
   <id>https://cguanpeng.com/blog-ja/</id>
   <link href="https://cguanpeng.com/blog-ja/"/>
   <link rel="self" href="https://cguanpeng.com/blog-ja/feed.xml"/>

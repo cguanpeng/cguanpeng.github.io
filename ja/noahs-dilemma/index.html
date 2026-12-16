@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <title>ノアのジレンマ – Guanpeng Chenのゲーム</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ノア、大洪水が襲来した。 生き残った動物たちを船員として集め、嵐の中で箱舟を導いてくれ。戦略を駆使し、予測不能な遭遇やコーラル・ボーンに立ち向かいながら…">
+  <link rel="canonical" href="https://cguanpeng.com/ja/noahs-dilemma/">
+  <link rel="alternate" hreflang="en" href="https://cguanpeng.com//">
+  <link rel="alternate" hreflang="zh-CN" href="https://cguanpeng.com/zh//">
+  <link rel="alternate" hreflang="ja" href="https://cguanpeng.com/ja//">
+  <link rel="alternate" hreflang="x-default" href="https://cguanpeng.com//">
+  <meta property="og:site_name" content="Guanpeng Chen">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:url" content="https://cguanpeng.com/ja/noahs-dilemma/">
+  <meta property="og:title" content="ノアのジレンマ – Guanpeng Chenのゲーム">
+  <meta property="og:description" content="ノア、大洪水が襲来した。 生き残った動物たちを船員として集め、嵐の中で箱舟を導いてくれ。戦略を駆使し、予測不能な遭遇やコーラル・ボーンに立ち向かいながら…">
+  <meta property="og:image" content="https://cguanpeng.com/img/Yvg5_-TIXo-1200.jpeg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="alternate" type="application/atom+xml" title="ブログ — Guanpeng Chen" href="/blog-ja/feed.xml">
+  <link href="/fonts/noto.css?v=7ce8a5c0" rel="stylesheet">
+  <link href="/css/site.css?v=fee13446" rel="stylesheet">
+</head>
+<body class="bg-stone-800 hover-pop">
+<header class="slim-header">
+  <nav class="slim-nav" aria-label="ゲーム / ブログ">
+    <a href="/ja" class="inline-block no-underline text-gray-400 hover:text-white border-2 border-gray-600 hover:bg-gray-600 font-medium rounded-lg text-sm px-5 py-2.5 text-center m-0">
+    ゲーム
+</a>
+
+    <a href="/blog-ja" class="inline-block no-underline text-gray-400 hover:text-white border-2 border-gray-600 hover:bg-gray-600 font-medium rounded-lg text-sm px-5 py-2.5 text-center m-0">
+    ブログ
+</a>
+
+  </nav>
+  <div class="slim-meta">
+    <!--Languages Buttons-->
+<div class="flex items-center text-sm">
+  <a class="text-slate-50 underline" href="//">English</a> <p class="px-2 text-gray-400"> | </p>
+  <a class="text-slate-50 underline" href="/zh//">中文</a> <p class="px-2 text-gray-400"> | </p>
+  <p class="text-gray-400">日本語</p>
+</div>
+
+    
+<div class="social-links flex items-center gap-3">
+    <a href="https://x.com/cguanpeng" target="_blank"><img class="size-6" src="/images/x.png" alt="X"></a>
+    <a href="https://discord.com/invite/ZxmFQmqgpj" target="_blank"><img class="size-6" src="/images/discord.png" alt="Discord"></a>
+    <a href="https://www.youtube.com/@cguanpeng" target="_blank"><img class="size-6" src="/images/youtube.png" alt="YouTube"></a>
+    <a href="https://store.steampowered.com/developer/cguanpeng" target="_blank"><img class="size-6" src="/images/steam.png" alt="Steam"></a>
+    <a href="https://undercurrent.itch.io/" target="_blank"><img class="size-6" src="/images/itch.png" alt="itch"></a>
+</div>
+
+  </div>
+</header>
+
+
+<!-- Header: partials/slim-header.liquid (slimHeader). Same column as the games page (52rem). -->
+<main class="mx-auto max-w-[52rem] pt-6 pb-8 px-4 text-slate-50">
+  <!--Key art (trailer), title, pitch, store buttons: like the featured block on the games page-->
+  <div>
+    
+    <button type="button" class="media-pop keyart" data-video="https://www.youtube-nocookie.com/embed/HBQsjWxSEsI?autoplay=1&rel=0" aria-label="トレーラーを再生: ノアのジレンマ">
+        <img src="/img/y5lEXIWA7z-640.webp" alt="ノアのジレンマ" loading="eager" decoding="async" class="w-full h-auto rounded-lg drop-shadow-lg" width="1920" height="1080" srcset="/img/y5lEXIWA7z-640.webp 640w, /img/y5lEXIWA7z-1280.webp 1280w, /img/y5lEXIWA7z-1920.webp 1920w" sizes="(min-width: 832px) 800px, calc(100vw - 32px)">
+        <span class="play-badge" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M7.5 6.2v11.6a1 1 0 0 0 1.52.85l9.1-5.8a1 1 0 0 0 0-1.7l-9.1-5.8A1 1 0 0 0 7.5 6.2Z"></path></svg>
+        </span>
+    </button>
+
+    <h1 class="game-title">ノアのジレンマ</h1>
+    <p class="game-pitch">ノアの箱舟 × ローグライク</p>
+    <div class="cta-row">
+      
+<a class="cta-steam" href="https://store.steampowered.com/app/2775160/?utm_source=cguanpeng.com&utm_campaign=game_page&utm_content=ja" target="_blank">
+    <img src="/images/steam.png" alt="">Steam
+</a>
+
+      <div class="flex flex-wrap pt-2">
+<a href="https://store-jp.nintendo.com/item/software/D70010000099845" target="_blank" class="text-white bg-[#a43740] hover:bg-[#a43740]/90 font-medium rounded-lg text-sm px-5 py-2.5 text-center inline-flex items-center me-2 mb-2 no-underline">
+    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="w-4 h-4 me-2 bi bi-nintendo-switch" viewBox="0 0 16 16">
+        <path d="M9.34 8.005c0-4.38.01-7.972.023-7.982C9.373.01 10.036 0 10.831 0c1.153 0 1.51.01 1.743.05 1.73.298 3.045 1.6 3.373 3.326.046.242.053.809.053 4.61 0 4.06.005 4.537-.123 4.976-.022.076-.048.15-.08.242a4.14 4.14 0 0 1-3.426 2.767c-.317.033-2.889.046-2.978.013-.05-.02-.053-.752-.053-7.979m4.675.269a1.62 1.62 0 0 0-1.113-1.034 1.61 1.61 0 0 0-1.938 1.073 1.9 1.9 0 0 0-.014.935 1.63 1.63 0 0 0 1.952 1.107c.51-.136.908-.504 1.11-1.028.11-.285.113-.742.003-1.053M3.71 3.317c-.208.04-.526.199-.695.348-.348.301-.52.729-.494 1.232.013.262.03.332.136.544.155.321.39.556.712.715.222.11.278.123.567.133.261.01.354 0 .53-.06.719-.242 1.153-.94 1.03-1.656-.142-.852-.95-1.422-1.786-1.256"></path>
+        <path d="M3.425.053a4.14 4.14 0 0 0-3.28 3.015C0 3.628-.01 3.956.005 8.3c.01 3.99.014 4.082.08 4.39.368 1.66 1.548 2.844 3.224 3.235.22.05.497.06 2.29.07 1.856.012 2.048.009 2.097-.04.05-.05.053-.69.053-7.94 0-5.374-.01-7.906-.033-7.952-.033-.06-.09-.063-2.03-.06-1.578.004-2.052.014-2.26.05Zm3 14.665-1.35-.016c-1.242-.013-1.375-.02-1.623-.083a2.81 2.81 0 0 1-2.08-2.167c-.074-.335-.074-8.579-.004-8.907a2.85 2.85 0 0 1 1.716-2.05c.438-.176.64-.196 2.058-.2l1.282-.003v13.426Z"></path>
+    </svg>
+    Switch
+</a>
+</div>
+      <span class="status-badge is-released"><span aria-hidden="true"></span>2025年5月16日発売</span>
+    </div>
+  </div>
+
+  <!--Facts-->
+  <dl class="facts">
+    <div><dt>発売</dt><dd>2025年5月16日</dd></div><div><dt>プラットフォーム</dt><dd>Windows、macOS、Nintendo Switch</dd></div><div><dt>ジャンル</dt><dd>ストラテジー・ローグライク</dd></div><div><dt>対応言語</dt><dd>英語、簡体中国語、繁体中国語、日本語</dd></div>
+  </dl>
+
+  <!--About: one paragraph per <br>-separated line of game.yml "description"-->
+  <section class="game-section">
+    <h2>ゲーム概要</h2>
+    <div class="game-about">
+      <p>ノア、大洪水が襲来した。</p>
+      <p>生き残った動物たちを船員として集め、嵐の中で箱舟を導いてくれ。戦略を駆使し、予測不能な遭遇やコーラル・ボーンに立ち向かいながら、</p>
+      <p>新たに創られた世界の海を切り拓くのだ。この運命を乗り越える準備はできているか？</p>
+    </div>
+    <p class="game-presskit"><a href="/presskit-ja/noah">プレスキット →</a></p>
+  </section>
+  <section class="game-section">
+    <h2>スクリーンショット</h2>
+    <div class="shots" data-shots="">
+        <div class="shots-track" data-track="">
+            <div class="shots-page">
+                <button type="button" class="media-pop shot" data-zoom=""><img src="/img/ulYFbYQYFM-480.webp" alt="ノアのジレンマ スクリーンショット 1" loading="lazy" decoding="async" class="w-full h-auto rounded-lg drop-shadow-lg" width="1920" height="1080" srcset="/img/ulYFbYQYFM-480.webp 480w, /img/ulYFbYQYFM-960.webp 960w, /img/ulYFbYQYFM-1920.webp 1920w" sizes="(min-width: 832px) 259px, (min-width: 640px) calc(33vw - 19px), calc(50vw - 22px)"></button>
+                <button type="button" class="media-pop shot" data-zoom=""><img src="/img/62wm4ocEHk-480.webp" alt="ノアのジレンマ スクリーンショット 2" loading="lazy" decoding="async" class="w-full h-auto rounded-lg drop-shadow-lg" width="1920" height="1080" srcset="/img/62wm4ocEHk-480.webp 480w, /img/62wm4ocEHk-960.webp 960w, /img/62wm4ocEHk-1920.webp 1920w" sizes="(min-width: 832px) 259px, (min-width: 640px) calc(33vw - 19px), calc(50vw - 22px)"></button>
+                <button type="button" class="media-pop shot" data-zoom=""><img src="/img/NZHdaBlR-K-480.webp" alt="ノアのジレンマ スクリーンショット 3" loading="lazy" decoding="async" class="w-full h-auto rounded-lg drop-shadow-lg" width="1920" height="1080" srcset="/img/NZHdaBlR-K-480.webp 480w, /img/NZHdaBlR-K-960.webp 960w, /img/NZHdaBlR-K-1920.webp 1920w" sizes="(min-width: 832px) 259px, (min-width: 640px) calc(33vw - 19px), calc(50vw - 22px)"></button>
+                <button type="button" class="media-pop shot" data-zoom=""><img src="/img/QM42Mud1UW-480.webp" alt="ノアのジレンマ スクリーンショット 4" loading="lazy" decoding="async" class="w-full h-auto rounded-lg drop-shadow-lg" width="1920" height="1080" srcset="/img/QM42Mud1UW-480.webp 480w, /img/QM42Mud1UW-960.webp 960w, /img/QM42Mud1UW-1920.webp 1920w" sizes="(min-width: 832px) 259px, (min-width: 640px) calc(33vw - 19px), calc(50vw - 22px)"></button>
+                <button type="button" class="media-pop shot" data-zoom=""><img src="/img/ZGmoYFqtsK-480.webp" alt="ノアのジレンマ スクリーンショット 5" loading="lazy" decoding="async" class="w-full h-auto rounded-lg drop-shadow-lg" width="1920" height="1080" srcset="/img/ZGmoYFqtsK-480.webp 480w, /img/ZGmoYFqtsK-960.webp 960w, /img/ZGmoYFqtsK-1920.webp 1920w" sizes="(min-width: 832px) 259px, (min-width: 640px) calc(33vw - 19px), calc(50vw - 22px)"></button>
+                <button type="button" class="media-pop shot" data-zoom=""><img src="/img/0cm8bx8zvo-480.webp" alt="ノアのジレンマ スクリーンショット 6" loading="lazy" decoding="async" class="w-full h-auto rounded-lg drop-shadow-lg" width="1920" height="1080" srcset="/img/0cm8bx8zvo-480.webp 480w, /img/0cm8bx8zvo-960.webp 960w, /img/0cm8bx8zvo-1920.webp 1920w" sizes="(min-width: 832px) 259px, (min-width: 640px) calc(33vw - 19px), calc(50vw - 22px)"></button>
+            </div>
+            <div class="shots-page">
+                <button type="button" class="media-pop shot" data-zoom=""><img src="/img/5Zw8Q94d8r-480.webp" alt="ノアのジレンマ スクリーンショット 7" loading="lazy" decoding="async" class="w-full h-auto rounded-lg drop-shadow-lg" width="1920" height="1080" srcset="/img/5Zw8Q94d8r-480.webp 480w, /img/5Zw8Q94d8r-960.webp 960w, /img/5Zw8Q94d8r-1920.webp 1920w" sizes="(min-width: 832px) 259px, (min-width: 640px) calc(33vw - 19px), calc(50vw - 22px)"></button>
+                <button type="button" class="media-pop shot" data-zoom=""><img src="/img/abEZFQqzGM-480.webp" alt="ノアのジレンマ スクリーンショット 8" loading="lazy" decoding="async" class="w-full h-auto rounded-lg drop-shadow-lg" width="1920" height="1080" srcset="/img/abEZFQqzGM-480.webp 480w, /img/abEZFQqzGM-960.webp 960w, /img/abEZFQqzGM-1920.webp 1920w" sizes="(min-width: 832px) 259px, (min-width: 640px) calc(33vw - 19px), calc(50vw - 22px)"></button>
+                <button type="button" class="media-pop shot" data-zoom=""><img src="/img/zfJebRhgJ--480.webp" alt="ノアのジレンマ スクリーンショット 9" loading="lazy" decoding="async" class="w-full h-auto rounded-lg drop-shadow-lg" width="1920" height="1080" srcset="/img/zfJebRhgJ--480.webp 480w, /img/zfJebRhgJ--960.webp 960w, /img/zfJebRhgJ--1920.webp 1920w" sizes="(min-width: 832px) 259px, (min-width: 640px) calc(33vw - 19px), calc(50vw - 22px)"></button>
+                <button type="button" class="media-pop shot" data-zoom=""><img src="/img/yegqnReJfr-480.webp" alt="ノアのジレンマ スクリーンショット 10" loading="lazy" decoding="async" class="w-full h-auto rounded-lg drop-shadow-lg" width="1920" height="1080" srcset="/img/yegqnReJfr-480.webp 480w, /img/yegqnReJfr-960.webp 960w, /img/yegqnReJfr-1920.webp 1920w" sizes="(min-width: 832px) 259px, (min-width: 640px) calc(33vw - 19px), calc(50vw - 22px)"></button>
+                <button type="button" class="media-pop shot" data-zoom=""><img src="/img/LwKX97pKsf-480.webp" alt="ノアのジレンマ スクリーンショット 11" loading="lazy" decoding="async" class="w-full h-auto rounded-lg drop-shadow-lg" width="1920" height="1080" srcset="/img/LwKX97pKsf-480.webp 480w, /img/LwKX97pKsf-960.webp 960w, /img/LwKX97pKsf-1920.webp 1920w" sizes="(min-width: 832px) 259px, (min-width: 640px) calc(33vw - 19px), calc(50vw - 22px)"></button>
+                <button type="button" class="media-pop shot" data-zoom=""><img src="/img/AZYfURrvN1-480.webp" alt="ノアのジレンマ スクリーンショット 12" loading="lazy" decoding="async" class="w-full h-auto rounded-lg drop-shadow-lg" width="1920" height="1080" srcset="/img/AZYfURrvN1-480.webp 480w, /img/AZYfURrvN1-960.webp 960w, /img/AZYfURrvN1-1920.webp 1920w" sizes="(min-width: 832px) 259px, (min-width: 640px) calc(33vw - 19px), calc(50vw - 22px)"></button>
+            </div>
+            <div class="shots-page">
+                <button type="button" class="media-pop shot" data-zoom=""><img src="/img/4Zprwbz51--480.webp" alt="ノアのジレンマ スクリーンショット 13" loading="lazy" decoding="async" class="w-full h-auto rounded-lg drop-shadow-lg" width="1920" height="1080" srcset="/img/4Zprwbz51--480.webp 480w, /img/4Zprwbz51--960.webp 960w, /img/4Zprwbz51--1920.webp 1920w" sizes="(min-width: 832px) 259px, (min-width: 640px) calc(33vw - 19px), calc(50vw - 22px)"></button>
+                <button type="button" class="media-pop shot" data-zoom=""><img src="/img/2QdyeU0ALY-480.webp" alt="ノアのジレンマ スクリーンショット 14" loading="lazy" decoding="async" class="w-full h-auto rounded-lg drop-shadow-lg" width="1920" height="1080" srcset="/img/2QdyeU0ALY-480.webp 480w, /img/2QdyeU0ALY-960.webp 960w, /img/2QdyeU0ALY-1920.webp 1920w" sizes="(min-width: 832px) 259px, (min-width: 640px) calc(33vw - 19px), calc(50vw - 22px)"></button>
+                <button type="button" class="media-pop shot" data-zoom=""><img src="/img/giJA9_Eve2-480.webp" alt="ノアのジレンマ スクリーンショット 15" loading="lazy" decoding="async" class="w-full h-auto rounded-lg drop-shadow-lg" width="1920" height="1080" srcset="/img/giJA9_Eve2-480.webp 480w, /img/giJA9_Eve2-960.webp 960w, /img/giJA9_Eve2-1920.webp 1920w" sizes="(min-width: 832px) 259px, (min-width: 640px) calc(33vw - 19px), calc(50vw - 22px)"></button>
+                <button type="button" class="media-pop shot" data-zoom=""><img src="/img/Lic1MbbFa9-480.webp" alt="ノアのジレンマ スクリーンショット 16" loading="lazy" decoding="async" class="w-full h-auto rounded-lg drop-shadow-lg" width="1920" height="1080" srcset="/img/Lic1MbbFa9-480.webp 480w, /img/Lic1MbbFa9-960.webp 960w, /img/Lic1MbbFa9-1920.webp 1920w" sizes="(min-width: 832px) 259px, (min-width: 640px) calc(33vw - 19px), calc(50vw - 22px)"></button>
+                <button type="button" class="media-pop shot" data-zoom=""><img src="/img/WIgu-AzUrI-480.webp" alt="ノアのジレンマ スクリーンショット 17" loading="lazy" decoding="async" class="w-full h-auto rounded-lg drop-shadow-lg" width="1920" height="1080" srcset="/img/WIgu-AzUrI-480.webp 480w, /img/WIgu-AzUrI-960.webp 960w, /img/WIgu-AzUrI-1920.webp 1920w" sizes="(min-width: 832px) 259px, (min-width: 640px) calc(33vw - 19px), calc(50vw - 22px)"></button>
+                <button type="button" class="media-pop shot" data-zoom=""><img src="/img/YI35bJVshB-480.webp" alt="ノアのジレンマ スクリーンショット 18" loading="lazy" decoding="async" class="w-full h-auto rounded-lg drop-shadow-lg" width="1920" height="1080" srcset="/img/YI35bJVshB-480.webp 480w, /img/YI35bJVshB-960.webp 960w, /img/YI35bJVshB-1920.webp 1920w" sizes="(min-width: 832px) 259px, (min-width: 640px) calc(33vw - 19px), calc(50vw - 22px)"></button>
+            </div>
+            <div class="shots-page" data-count="1">
+                <button type="button" class="media-pop shot" data-zoom=""><img src="/img/F2sKh7ZGLF-480.webp" alt="ノアのジレンマ スクリーンショット 19" loading="lazy" decoding="async" class="w-full h-auto rounded-lg drop-shadow-lg" width="1920" height="1080" srcset="/img/F2sKh7ZGLF-480.webp 480w, /img/F2sKh7ZGLF-960.webp 960w, /img/F2sKh7ZGLF-1920.webp 1920w" sizes="(min-width: 832px) 529px, (min-width: 640px) calc(67vw - 27px), calc(100vw - 32px)"></button>
+            </div>
+        </div>
+        <button type="button" class="shots-arrow shots-prev" data-prev="" aria-label="前のスクリーンショット" hidden="">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 6 8.5 12l6 6"></path></svg>
+        </button>
+        <button type="button" class="shots-arrow shots-next" data-next="" aria-label="次のスクリーンショット">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 6l6 6-6 6"></path></svg>
+        </button>
+    </div>
+
+  </section>
+  <!--Mailing list-->
+  <div class="game-section">
+  <section class="signup" aria-labelledby="signup-title">
+    <h2 id="signup-title">『忘れられた氷菓を求めて』の発売をメールでお知らせ</h2>
+    <p>新作ゲームの発売・発表、または体験版の配信時にのみメールをお送りします。</p>
+    <form action="https://app.kit.com/forms/10337545/subscriptions" method="post" data-signup="" data-sending="送信中…" data-done="あと少しです。届いたメールのリンクをクリックして登録を完了してください。" data-invalid="メールアドレスの形式が正しくないようです。" data-failed="エラーが発生しました。しばらくしてからもう一度お試しください。">
+        <input type="email" name="email_address" required="" autocomplete="email" placeholder="メールアドレス" aria-label="メールアドレス">
+        <button type="submit">登録する</button>
+    </form>
+    <p class="signup-status" data-status="" role="status" aria-live="polite"></p>
+    <p class="signup-small">いつでも配信停止できます。
+    </p>
+</section>
+<script src="/js/signup.js?v=376a38d1" defer=""></script>
+
+  </div>
+
+  <!--Other games-->
+  <section class="game-section">
+    <h2>その他のゲーム</h2>
+    <div class="more-games">
+      <a class="media-pop" href="/ja/dying-in-the-sun/"><img src="/img/3YOvNe88yN-400.webp" alt="" loading="lazy" decoding="async" class="w-full aspect-video object-cover rounded-lg drop-shadow-lg" width="800" height="450" srcset="/img/3YOvNe88yN-400.webp 400w, /img/3YOvNe88yN-800.webp 800w" sizes="(min-width: 832px) 376px, calc(50vw - 40px)"><span>陽射しの下で</span></a>
+      <a class="media-pop" href="/ja/in-search-of-the-ice-pop/"><img src="/img/Obl6Bv9Xvx-400.webp" alt="" loading="lazy" decoding="async" class="w-full aspect-video object-cover rounded-lg drop-shadow-lg" width="800" height="450" srcset="/img/Obl6Bv9Xvx-400.webp 400w, /img/Obl6Bv9Xvx-800.webp 800w" sizes="(min-width: 832px) 376px, calc(50vw - 40px)"><span>忘れられた氷菓を求めて</span></a>
+      <a class="media-pop" href="/ja/booth/"><img src="/img/DPw1eqc9oj-400.webp" alt="" loading="lazy" decoding="async" class="w-full aspect-video object-cover rounded-lg drop-shadow-lg" width="800" height="450" srcset="/img/DPw1eqc9oj-400.webp 400w, /img/DPw1eqc9oj-800.webp 800w" sizes="(min-width: 832px) 376px, calc(50vw - 40px)"><span>Booth: A Dystopian Adventure</span></a>
+    </div>
+  </section>
+
+  <!--Right under "More games": every game on the Steam developer page-->
+  <div class="flex justify-center pt-14 pb-6">
+    <a class="cta-steam" href="https://store.steampowered.com/developer/cguanpeng?utm_source=cguanpeng.com&utm_campaign=game_page_bottom&utm_content=ja" target="_blank">
+      <img src="/images/steam.png" alt="">Steamで全作品を見る
+    </a>
+  </div>
+  <hr class="mt-8 bg-slate-50 border-1">
+</main>
+
+<dialog class="lightbox" data-lightbox="">
+  <div class="lightbox-frame" data-frame=""></div>
+  <button type="button" class="lightbox-close" data-close="" aria-label="閉じる">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"></path></svg>
+  </button>
+</dialog>
+<script src="/js/games.js?v=5c485432" defer=""></script>
+
+
+
+<footer class="footer">
+    <div class="container">
+        <p class="text-center pt-6 pb-2 text-base font-normal text-gray-500">
+            © 2016-2026 Guanpeng Chen. All rights reserved.
+        </p>
+        <!--Visit counter: invisible until the count arrives-->
+        <p class="flex justify-center items-center gap-1.5 pb-8 mb-4 text-sm text-gray-500" data-visits="" data-since="2026-12-01" data-other="{n} visits since December 2026" data-one="{n} visit since December 2026" style="visibility: hidden">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+            <span data-visits-text="">…</span>
+        </p>
+    </div>
+</footer>
+
+<!--Back to top: appears once the page is scrolled (src/client/top.js)-->
+<button type="button" class="to-top" data-to-top="" aria-label="トップに戻る" title="トップに戻る" hidden="">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 14.5l6-6 6 6"></path></svg>
+</button>
+<script src="/js/visits.js?v=32910e43" defer=""></script>
+<script src="/js/top.js?v=ef52831d" defer=""></script>
+<!--GoatCounter analytics (ignores localhost)-->
+<script data-goatcounter="https://cguanpeng.goatcounter.com/count" async="" src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

@@ -16,14 +16,14 @@
   <meta property="og:url" content="https://cguanpeng.com/">
   <meta property="og:title" content="Games by Guanpeng Chen">
   <meta property="og:description" content="Indie games by Guanpeng Chen: trailers, screenshots and where to play them.">
-  <meta property="og:image" content="https://cguanpeng.com/img/ghQcrqTZBL-1200.jpeg">
+  <meta property="og:image" content="https://cguanpeng.com/img/clzBzfvyFJ-1200.jpeg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="alternate" type="application/atom+xml" title="Blog — Guanpeng Chen" href="/blog/feed.xml">
-  <link href="/fonts/noto.css?v=cdcb85a0" rel="stylesheet">
-  <link href="/css/site.css?v=aafde432" rel="stylesheet">
+  <link href="/fonts/noto.css?v=7ce8a5c0" rel="stylesheet">
+  <link href="/css/site.css?v=fee13446" rel="stylesheet">
 </head>
 <body class="bg-stone-800 hover-pop">
 <div class="container py-16 px-4">
@@ -31,6 +31,7 @@
     Games by Guanpeng Chen
   </h1>
 </div>
+
 
 <!--Social Icons-->
 <div class="container">
@@ -79,13 +80,58 @@
 <!-- About 43% of a 1920px screen; keeps the description lines at a readable 60–75 characters. -->
 <div class="mx-auto max-w-[52rem] py-8 px-4">
   <hr class="bg-slate-50 border-1">
+  <!--Featured game (game.yml "featured: true"); its key art loads first-->
+  <section class="featured" aria-labelledby="featured-title">
+    <p class="featured-kicker">
+        <span>Next game</span>
+        <span class="status-badge"><span aria-hidden="true"></span>Currently in Development</span>
+    </p>
+    
+    <button type="button" class="media-pop keyart" data-video="https://www.youtube-nocookie.com/embed/aKrOvdEFOkw?autoplay=1&rel=0" aria-label="Play trailer: In Search of the Ice Pop">
+        <img src="/img/MqgZaAuN1R-640.webp" alt="In Search of the Ice Pop" loading="eager" decoding="async" class="w-full h-auto rounded-lg drop-shadow-lg" width="1920" height="1080" srcset="/img/MqgZaAuN1R-640.webp 640w, /img/MqgZaAuN1R-1280.webp 1280w, /img/MqgZaAuN1R-1920.webp 1920w" sizes="(min-width: 832px) 800px, calc(100vw - 32px)">
+        <span class="play-badge" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M7.5 6.2v11.6a1 1 0 0 0 1.52.85l9.1-5.8a1 1 0 0 0 0-1.7l-9.1-5.8A1 1 0 0 0 7.5 6.2Z"></path></svg>
+        </span>
+    </button>
 
-  <!--Ludography: every game's key art; a click jumps to its timeline entry. First thing on the page, so not lazy.-->
+    <h2 id="featured-title" class="featured-title"><a href="/in-search-of-the-ice-pop/">In Search of the Ice Pop</a></h2>
+    <p class="featured-pitch">A Slice-of-life Visual Novel Inspired by Personal Memories</p>
+    <p class="featured-when">Release: Summer 2027 · Windows, macOS</p>
+    <div class="cta-row">
+        
+<a class="cta-steam" href="https://store.steampowered.com/app/2775540/?utm_source=cguanpeng.com&utm_campaign=home_featured&utm_content=en" target="_blank">
+    <img src="/images/steam.png" alt="">Wishlist on Steam
+</a>
+
+        <a class="cta-ghost" href="/in-search-of-the-ice-pop/">About the game</a>
+    </div>
+</section>
+
+  <!--Mailing list-->
+  <div class="pt-14">
+  <section class="signup" aria-labelledby="signup-title">
+    <h2 id="signup-title">Get an email when In Search of the Ice Pop comes out</h2>
+    <p>You'll only receive an email when a new game is launched or announced, or when a demo becomes available.</p>
+    <form action="https://app.kit.com/forms/10337497/subscriptions" method="post" data-signup="" data-sending="Sending…" data-done="Almost done: check your inbox and click the link to confirm." data-invalid="That doesn&#39;t look like an email address." data-failed="Something went wrong. Please try again in a moment.">
+        <input type="email" name="email_address" required="" autocomplete="email" placeholder="Email address" aria-label="Email address">
+        <button type="submit">Notify me</button>
+    </form>
+    <p class="signup-status" data-status="" role="status" aria-live="polite"></p>
+    <p class="signup-small">Unsubscribe any time.
+    </p>
+</section>
+<script src="/js/signup.js?v=376a38d1" defer=""></script>
+
+  </div>
+
+  <hr class="mt-16 bg-slate-50 border-1">
+
+  <!--Ludography: every game's key art; a click jumps to its timeline entry. Eager only when it's the first thing on the page.-->
   <nav class="ludography grid grid-cols-2 gap-4 pt-16 px-4" aria-label="All games">
-    <a class="media-pop ludo" href="#sun"><img src="/img/KoB6KaLZEP-400.webp" alt="Dying in the Sun" loading="eager" decoding="async" class="w-full aspect-video object-cover rounded-lg drop-shadow-lg" width="800" height="450" srcset="/img/KoB6KaLZEP-400.webp 400w, /img/KoB6KaLZEP-800.webp 800w" sizes="(min-width: 832px) 376px, calc(50vw - 40px)"></a>
-    <a class="media-pop ludo" href="#icepop"><img src="/img/MqgZaAuN1R-400.webp" alt="In Search of the Ice Pop" loading="eager" decoding="async" class="w-full aspect-video object-cover rounded-lg drop-shadow-lg" width="800" height="450" srcset="/img/MqgZaAuN1R-400.webp 400w, /img/MqgZaAuN1R-800.webp 800w" sizes="(min-width: 832px) 376px, calc(50vw - 40px)"></a>
-    <a class="media-pop ludo" href="#noah"><img src="/img/y5lEXIWA7z-400.webp" alt="Noah's Dilemma" loading="eager" decoding="async" class="w-full aspect-video object-cover rounded-lg drop-shadow-lg" width="800" height="450" srcset="/img/y5lEXIWA7z-400.webp 400w, /img/y5lEXIWA7z-800.webp 800w" sizes="(min-width: 832px) 376px, calc(50vw - 40px)"></a>
-    <a class="media-pop ludo" href="#booth"><img src="/img/DPw1eqc9oj-400.webp" alt="Booth: A Dystopian Adventure" loading="eager" decoding="async" class="w-full aspect-video object-cover rounded-lg drop-shadow-lg" width="800" height="450" srcset="/img/DPw1eqc9oj-400.webp 400w, /img/DPw1eqc9oj-800.webp 800w" sizes="(min-width: 832px) 376px, calc(50vw - 40px)"></a>
+    <a class="media-pop ludo" href="#sun"><img src="/img/KoB6KaLZEP-400.webp" alt="Dying in the Sun" loading="lazy" decoding="async" class="w-full aspect-video object-cover rounded-lg drop-shadow-lg" width="800" height="450" srcset="/img/KoB6KaLZEP-400.webp 400w, /img/KoB6KaLZEP-800.webp 800w" sizes="(min-width: 832px) 376px, calc(50vw - 40px)"></a>
+    <a class="media-pop ludo" href="#icepop"><img src="/img/MqgZaAuN1R-400.webp" alt="In Search of the Ice Pop" loading="lazy" decoding="async" class="w-full aspect-video object-cover rounded-lg drop-shadow-lg" width="800" height="450" srcset="/img/MqgZaAuN1R-400.webp 400w, /img/MqgZaAuN1R-800.webp 800w" sizes="(min-width: 832px) 376px, calc(50vw - 40px)"></a>
+    <a class="media-pop ludo" href="#noah"><img src="/img/y5lEXIWA7z-400.webp" alt="Noah's Dilemma" loading="lazy" decoding="async" class="w-full aspect-video object-cover rounded-lg drop-shadow-lg" width="800" height="450" srcset="/img/y5lEXIWA7z-400.webp 400w, /img/y5lEXIWA7z-800.webp 800w" sizes="(min-width: 832px) 376px, calc(50vw - 40px)"></a>
+    <a class="media-pop ludo" href="#booth"><img src="/img/DPw1eqc9oj-400.webp" alt="Booth: A Dystopian Adventure" loading="lazy" decoding="async" class="w-full aspect-video object-cover rounded-lg drop-shadow-lg" width="800" height="450" srcset="/img/DPw1eqc9oj-400.webp 400w, /img/DPw1eqc9oj-800.webp 800w" sizes="(min-width: 832px) 376px, calc(50vw - 40px)"></a>
   </nav>
 
   <hr class="mt-16 bg-slate-50 border-1">
@@ -95,7 +141,7 @@
     <ol class="relative border-s border-gray-700">
       <li class="mb-10 ms-6 scroll-mt-8" id="sun">
     <div class="absolute w-6 h-6 rounded-full mt-3 -start-3 bg-gray-600"></div>
-    <h3 class="flex items-center mb-1 text-3xl font-semibold text-slate-50">Dying in the Sun</h3>
+    <h3 class="flex items-center mb-1 text-3xl font-semibold text-slate-50"><a class="game-link" href="/dying-in-the-sun/">Dying in the Sun</a></h3>
     <!--Status badge: green dot when released, amber while in development; the text is game.yml "status"-->
     <p class="status-badge" title="In development">
         <span aria-hidden="true"></span>Currently in Development
@@ -117,12 +163,14 @@
     </p>
 
     <!--Key art: plays the trailer when this language has one-->
+    
     <button type="button" class="media-pop keyart" data-video="https://www.youtube-nocookie.com/embed/zvoEQ5oMjvU?autoplay=1&rel=0" aria-label="Play trailer: Dying in the Sun">
-        <img src="/img/KoB6KaLZEP-640.webp" alt="Dying in the Sun" loading="eager" decoding="async" class="w-full h-auto rounded-lg drop-shadow-lg" width="1920" height="1080" srcset="/img/KoB6KaLZEP-640.webp 640w, /img/KoB6KaLZEP-1280.webp 1280w, /img/KoB6KaLZEP-1920.webp 1920w" sizes="(min-width: 832px) 743px, calc(100vw - 89px)">
+        <img src="/img/KoB6KaLZEP-640.webp" alt="Dying in the Sun" loading="lazy" decoding="async" class="w-full h-auto rounded-lg drop-shadow-lg" width="1920" height="1080" srcset="/img/KoB6KaLZEP-640.webp 640w, /img/KoB6KaLZEP-1280.webp 1280w, /img/KoB6KaLZEP-1920.webp 1920w" sizes="(min-width: 832px) 743px, calc(100vw - 89px)">
         <span class="play-badge" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="currentColor"><path d="M7.5 6.2v11.6a1 1 0 0 0 1.52.85l9.1-5.8a1 1 0 0 0 0-1.7l-9.1-5.8A1 1 0 0 0 7.5 6.2Z"></path></svg>
         </span>
     </button>
+
 
     <!--Screenshots: pages of 3 × 2, swipe/drag or use the arrows; click to enlarge-->
     <div class="shots" data-shots="">
@@ -148,9 +196,10 @@
         </button>
     </div>
 
+
     <div class="flex justify-center py-8">
         
-<a href="https://store.steampowered.com/app/2838540/" target="_blank" class="text-white bg-[#3b5998] hover:bg-[#3b5998]/90 font-medium rounded-lg text-sm px-5 py-2.5 text-center inline-flex items-center me-2 mb-2 no-underline">
+<a href="https://store.steampowered.com/app/2838540/?utm_source=cguanpeng.com&utm_campaign=timeline&utm_content=en" target="_blank" class="text-white bg-[#3b5998] hover:bg-[#3b5998]/90 font-medium rounded-lg text-sm px-5 py-2.5 text-center inline-flex items-center me-2 mb-2 no-underline">
     <img class="w-4 h-4 me-2" src="/images/steam.png" alt="">
     Wishlist on Steam
 </a>
@@ -160,7 +209,7 @@
 
       <li class="mb-10 ms-6 scroll-mt-8" id="icepop">
     <div class="absolute w-6 h-6 rounded-full mt-3 -start-3 bg-gray-600"></div>
-    <h3 class="flex items-center mb-1 text-3xl font-semibold text-slate-50">In Search of the Ice Pop</h3>
+    <h3 class="flex items-center mb-1 text-3xl font-semibold text-slate-50"><a class="game-link" href="/in-search-of-the-ice-pop/">In Search of the Ice Pop</a></h3>
     <!--Status badge: green dot when released, amber while in development; the text is game.yml "status"-->
     <p class="status-badge" title="In development">
         <span aria-hidden="true"></span>Currently in Development
@@ -182,12 +231,14 @@
     </p>
 
     <!--Key art: plays the trailer when this language has one-->
+    
     <button type="button" class="media-pop keyart" data-video="https://www.youtube-nocookie.com/embed/aKrOvdEFOkw?autoplay=1&rel=0" aria-label="Play trailer: In Search of the Ice Pop">
         <img src="/img/MqgZaAuN1R-640.webp" alt="In Search of the Ice Pop" loading="lazy" decoding="async" class="w-full h-auto rounded-lg drop-shadow-lg" width="1920" height="1080" srcset="/img/MqgZaAuN1R-640.webp 640w, /img/MqgZaAuN1R-1280.webp 1280w, /img/MqgZaAuN1R-1920.webp 1920w" sizes="(min-width: 832px) 743px, calc(100vw - 89px)">
         <span class="play-badge" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="currentColor"><path d="M7.5 6.2v11.6a1 1 0 0 0 1.52.85l9.1-5.8a1 1 0 0 0 0-1.7l-9.1-5.8A1 1 0 0 0 7.5 6.2Z"></path></svg>
         </span>
     </button>
+
 
     <!--Screenshots: pages of 3 × 2, swipe/drag or use the arrows; click to enlarge-->
     <div class="shots" data-shots="">
@@ -213,9 +264,10 @@
         </button>
     </div>
 
+
     <div class="flex justify-center py-8">
         
-<a href="https://store.steampowered.com/app/2775540/" target="_blank" class="text-white bg-[#3b5998] hover:bg-[#3b5998]/90 font-medium rounded-lg text-sm px-5 py-2.5 text-center inline-flex items-center me-2 mb-2 no-underline">
+<a href="https://store.steampowered.com/app/2775540/?utm_source=cguanpeng.com&utm_campaign=timeline&utm_content=en" target="_blank" class="text-white bg-[#3b5998] hover:bg-[#3b5998]/90 font-medium rounded-lg text-sm px-5 py-2.5 text-center inline-flex items-center me-2 mb-2 no-underline">
     <img class="w-4 h-4 me-2" src="/images/steam.png" alt="">
     Wishlist on Steam
 </a>
@@ -225,7 +277,7 @@
 
       <li class="mb-10 ms-6 scroll-mt-8" id="noah">
     <div class="absolute w-6 h-6 rounded-full mt-3 -start-3 bg-gray-600"></div>
-    <h3 class="flex items-center mb-1 text-3xl font-semibold text-slate-50">Noah's Dilemma</h3>
+    <h3 class="flex items-center mb-1 text-3xl font-semibold text-slate-50"><a class="game-link" href="/noahs-dilemma/">Noah's Dilemma</a></h3>
     <!--Status badge: green dot when released, amber while in development; the text is game.yml "status"-->
     <p class="status-badge is-released" title="Released">
         <span aria-hidden="true"></span>Released on May 16, 2025
@@ -247,12 +299,14 @@
     </p>
 
     <!--Key art: plays the trailer when this language has one-->
+    
     <button type="button" class="media-pop keyart" data-video="https://www.youtube-nocookie.com/embed/k9QPHSa_AhQ?autoplay=1&rel=0" aria-label="Play trailer: Noah&#39;s Dilemma">
         <img src="/img/y5lEXIWA7z-640.webp" alt="Noah's Dilemma" loading="lazy" decoding="async" class="w-full h-auto rounded-lg drop-shadow-lg" width="1920" height="1080" srcset="/img/y5lEXIWA7z-640.webp 640w, /img/y5lEXIWA7z-1280.webp 1280w, /img/y5lEXIWA7z-1920.webp 1920w" sizes="(min-width: 832px) 743px, calc(100vw - 89px)">
         <span class="play-badge" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="currentColor"><path d="M7.5 6.2v11.6a1 1 0 0 0 1.52.85l9.1-5.8a1 1 0 0 0 0-1.7l-9.1-5.8A1 1 0 0 0 7.5 6.2Z"></path></svg>
         </span>
     </button>
+
 
     <!--Screenshots: pages of 3 × 2, swipe/drag or use the arrows; click to enlarge-->
     <div class="shots" data-shots="">
@@ -294,9 +348,10 @@
         </button>
     </div>
 
+
     <div class="flex justify-center py-8">
         
-<a href="https://store.steampowered.com/app/2775160/" target="_blank" class="text-white bg-[#3b5998] hover:bg-[#3b5998]/90 font-medium rounded-lg text-sm px-5 py-2.5 text-center inline-flex items-center me-2 mb-2 no-underline">
+<a href="https://store.steampowered.com/app/2775160/?utm_source=cguanpeng.com&utm_campaign=timeline&utm_content=en" target="_blank" class="text-white bg-[#3b5998] hover:bg-[#3b5998]/90 font-medium rounded-lg text-sm px-5 py-2.5 text-center inline-flex items-center me-2 mb-2 no-underline">
     <img class="w-4 h-4 me-2" src="/images/steam.png" alt="">
     Steam
 </a>
@@ -313,7 +368,7 @@
 
       <li class="mb-10 ms-6 scroll-mt-8" id="booth">
     <div class="absolute w-6 h-6 rounded-full mt-3 -start-3 bg-gray-600"></div>
-    <h3 class="flex items-center mb-1 text-3xl font-semibold text-slate-50">Booth: A Dystopian Adventure</h3>
+    <h3 class="flex items-center mb-1 text-3xl font-semibold text-slate-50"><a class="game-link" href="/booth/">Booth: A Dystopian Adventure</a></h3>
     <!--Status badge: green dot when released, amber while in development; the text is game.yml "status"-->
     <p class="status-badge is-released" title="Released">
         <span aria-hidden="true"></span>Released on July 22, 2020
@@ -335,12 +390,14 @@
     </p>
 
     <!--Key art: plays the trailer when this language has one-->
+    
     <button type="button" class="media-pop keyart" data-video="https://www.youtube-nocookie.com/embed/QVhGrw00FZA?autoplay=1&rel=0" aria-label="Play trailer: Booth: A Dystopian Adventure">
         <img src="/img/DPw1eqc9oj-640.webp" alt="Booth: A Dystopian Adventure" loading="lazy" decoding="async" class="w-full h-auto rounded-lg drop-shadow-lg" width="1920" height="1080" srcset="/img/DPw1eqc9oj-640.webp 640w, /img/DPw1eqc9oj-1280.webp 1280w, /img/DPw1eqc9oj-1920.webp 1920w" sizes="(min-width: 832px) 743px, calc(100vw - 89px)">
         <span class="play-badge" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="currentColor"><path d="M7.5 6.2v11.6a1 1 0 0 0 1.52.85l9.1-5.8a1 1 0 0 0 0-1.7l-9.1-5.8A1 1 0 0 0 7.5 6.2Z"></path></svg>
         </span>
     </button>
+
 
     <!--Screenshots: pages of 3 × 2, swipe/drag or use the arrows; click to enlarge-->
     <div class="shots" data-shots="">
@@ -367,9 +424,10 @@
         </button>
     </div>
 
+
     <div class="flex justify-center py-8">
         
-<a href="https://store.steampowered.com/app/761350/" target="_blank" class="text-white bg-[#3b5998] hover:bg-[#3b5998]/90 font-medium rounded-lg text-sm px-5 py-2.5 text-center inline-flex items-center me-2 mb-2 no-underline">
+<a href="https://store.steampowered.com/app/761350/?utm_source=cguanpeng.com&utm_campaign=timeline&utm_content=en" target="_blank" class="text-white bg-[#3b5998] hover:bg-[#3b5998]/90 font-medium rounded-lg text-sm px-5 py-2.5 text-center inline-flex items-center me-2 mb-2 no-underline">
     <img class="w-4 h-4 me-2" src="/images/steam.png" alt="">
     Steam
 </a>
@@ -391,7 +449,6 @@
   <hr class="bg-slate-50 border-1">
 </div>
 
-<!--Enlarged screenshot / trailer, shared by every game (src/client/games.js)-->
 <dialog class="lightbox" data-lightbox="">
   <div class="lightbox-frame" data-frame=""></div>
   <button type="button" class="lightbox-close" data-close="" aria-label="Close">
@@ -399,6 +456,7 @@
   </button>
 </dialog>
 <script src="/js/games.js?v=5c485432" defer=""></script>
+
 
 
 <footer class="footer">

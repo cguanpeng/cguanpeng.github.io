@@ -576,6 +576,9 @@ video {
 .-start-3 {
   inset-inline-start: -0.75rem;
 }
+.m-0 {
+  margin: 0px;
+}
 .mx-auto {
   margin-left: auto;
   margin-right: auto;
@@ -607,6 +610,9 @@ video {
 .mt-3 {
   margin-top: 0.75rem;
 }
+.mt-8 {
+  margin-top: 2rem;
+}
 .block {
   display: block;
 }
@@ -630,6 +636,10 @@ video {
 }
 .aspect-video {
   aspect-ratio: 16 / 9;
+}
+.size-6 {
+  width: 1.5rem;
+  height: 1.5rem;
 }
 .size-8 {
   width: 2rem;
@@ -708,6 +718,9 @@ video {
 }
 .gap-10 {
   gap: 2.5rem;
+}
+.gap-3 {
+  gap: 0.75rem;
 }
 .gap-4 {
   gap: 1rem;
@@ -801,6 +814,10 @@ video {
 }
 .p-4 {
   padding: 1rem;
+}
+.px-2 {
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
 }
 .px-4 {
   padding-left: 1rem;
@@ -1461,6 +1478,330 @@ html:has(.lightbox[open]) {
 .lightbox-close:hover {
     color: #fff;
     background: rgb(255 255 255 / 0.12);
+}
+
+/* ---------------------------------------------------------------------------------------------
+ * Featured game (partials/featured.liquid), game pages (pages/game.liquid), mailing list box
+ * (partials/signup.liquid), thank-you page (pages/subscribed.liquid).
+ * ------------------------------------------------------------------------------------------- */
+.featured {
+    padding-top: 3.5rem;
+}
+.featured-kicker {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+}
+.featured-kicker > span:first-child {
+    color: #d1d5db; /* gray-300 */
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+.featured-kicker .status-badge {
+    margin: 0;
+}
+.featured-title,
+.game-title {
+    padding: 1.5rem 0 0;
+    text-align: left;
+    font-size: 2.75rem;
+    line-height: 1.1;
+    font-weight: 700;
+    color: #f8fafc; /* slate-50 */
+}
+.featured-title a,
+.game-link {
+    text-decoration: none;
+}
+.hover-pop :is(.featured-title a, .game-link) {
+    display: inline-block;
+    transform-origin: left center;
+    --pop-scale: 1.03;
+    --pop-turn: 0.4deg;
+}
+.featured-pitch,
+.game-pitch {
+    margin-top: 0.75rem;
+    font-size: 1.25rem;
+    line-height: 1.5;
+    color: #d1d5db; /* gray-300 */
+}
+.featured-when {
+    margin: 0.25rem 0 1.5rem;
+    color: #9ca3af; /* gray-400 */
+}
+.cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem 1rem;
+}
+.game-pitch + .cta-row {
+    padding-top: 1.5rem;
+}
+/* The big Steam button: the site's Steam blue (store-buttons.liquid), larger. */
+.cta-steam {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.8rem 1.4rem;
+    border-radius: 0.6rem;
+    background: #3b5998;
+    color: #fff;
+    font-size: 1.05rem;
+    font-weight: 600;
+    line-height: 1.4;
+    text-decoration: none;
+    box-shadow: 0 6px 20px rgb(59 89 152 / 0.35);
+    transition: background-color 0.15s;
+}
+.cta-steam:hover {
+    background: rgb(59 89 152 / 0.9);
+}
+.cta-steam img {
+    width: 1.35rem;
+    height: 1.35rem;
+}
+.cta-ghost {
+    display: inline-flex;
+    align-items: center;
+    padding: calc(0.8rem - 2px) 1.4rem;
+    border: 2px solid #4b5563; /* gray-600, like the nav buttons */
+    border-radius: 0.6rem;
+    color: #d1d5db;
+    font-size: 1.05rem;
+    font-weight: 600;
+    line-height: 1.4;
+    text-decoration: none;
+    transition: background-color 0.15s, color 0.15s;
+}
+.cta-ghost:hover {
+    background: #4b5563;
+    color: #fff;
+}
+.cta-row .status-badge {
+    margin: 0;
+}
+@media (max-width: 639px) {
+    .featured-title,
+    .game-title {
+        font-size: 2.1rem;
+    }
+    .cta-steam,
+    .cta-ghost {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+/* Game page */
+.slim-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem 1.5rem;
+    max-width: 52rem;
+    margin: 0 auto;
+    padding: 1.5rem 1rem 0;
+}
+.slim-nav {
+    display: flex;
+    gap: 0.5rem;
+}
+.slim-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem 1.25rem;
+}
+@media (max-width: 639px) {
+    .slim-header,
+    .slim-meta {
+        justify-content: center;
+    }
+}
+.facts {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+    gap: 1px;
+    margin-top: 2.5rem;
+    overflow: hidden;
+    border: 1px solid #44403c; /* stone-700 */
+    border-radius: 0.75rem;
+    background: #44403c;
+}
+.facts div {
+    padding: 0.75rem 1rem;
+    background: #1c1917; /* stone-900 */
+}
+.facts dt {
+    color: #9ca3af; /* gray-400 */
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    line-height: 1.5;
+}
+.facts dd {
+    margin-top: 0.15rem;
+    color: #e7e5e4; /* stone-200 */
+    line-height: 1.5;
+}
+.game-section {
+    padding-top: 3.5rem;
+}
+.game-section > h2 {
+    padding: 0 0 1rem;
+    text-align: left;
+    font-weight: 600;
+}
+.game-about p {
+    margin-bottom: 0.75rem;
+    color: #d1d5db;
+    font-size: 1.05rem;
+    line-height: 1.75;
+}
+.game-about:lang(ja),
+.facts dd:lang(ja) {
+    word-break: auto-phrase;
+}
+.game-presskit a {
+    color: #9ca3af;
+}
+.game-presskit a:hover {
+    color: #fff;
+}
+.game-section .shots {
+    margin-top: 0;
+}
+.more-games {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+}
+.more-games a {
+    display: block;
+    color: #d1d5db;
+    line-height: 1.4;
+    text-decoration: none;
+}
+.more-games span {
+    display: block;
+    padding-top: 0.5rem;
+}
+.hover-pop .more-games a {
+    --pop-scale: 1.04;
+    --pop-turn: 0.6deg;
+}
+@media (max-width: 639px) {
+    .more-games {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mailing list box */
+.signup {
+    padding: 1.5rem;
+    border: 1px solid #44403c; /* stone-700 */
+    border-radius: 0.9rem;
+    background: #1c1917; /* stone-900 */
+    color: #f8fafc;
+}
+.signup h2 {
+    padding: 0 0 0.4rem;
+    text-align: left;
+    font-size: 1.25rem;
+    font-weight: 600;
+    line-height: 1.4;
+}
+.signup p {
+    color: #9ca3af; /* gray-400 */
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+.signup form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-top: 1rem;
+}
+.signup form[hidden] {
+    display: none;
+}
+.signup input {
+    flex: 1 1 14rem;
+    min-width: 0;
+    padding: 0.7rem 0.9rem;
+    border: 1px solid #57534e; /* stone-600 */
+    border-radius: 0.6rem;
+    background: #292524; /* stone-800 */
+    color: #f8fafc;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+.signup input::-moz-placeholder {
+    color: #9ca3af;
+}
+.signup input::placeholder {
+    color: #9ca3af;
+}
+.signup input:focus {
+    outline: 2px solid #3b5998;
+    outline-offset: 1px;
+}
+.signup button {
+    padding: 0.7rem 1.25rem;
+    border-radius: 0.6rem;
+    background: #f8fafc;
+    color: #1c1917;
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.5;
+}
+.signup button:disabled {
+    opacity: 0.6;
+}
+.hover-pop .signup button {
+    --pop-scale: 1.04;
+    --pop-turn: 0.5deg;
+}
+.signup .signup-status:empty {
+    display: none;
+}
+.signup .signup-status {
+    margin-top: 0.75rem;
+    color: #e7e5e4;
+}
+.signup .signup-status[data-state="done"] {
+    color: #6ee7b7; /* emerald-300 */
+    font-size: 1.05rem;
+}
+.signup .signup-status[data-state="error"] {
+    color: #fca5a5; /* red-300 */
+}
+.signup .signup-small {
+    margin-top: 0.75rem;
+    font-size: 0.85rem;
+}
+.signup-small a {
+    color: #e7e5e4;
+}
+.signup-small a:hover {
+    color: #fff;
+}
+
+/* Thank-you page */
+.thanks-text {
+    padding-top: 3rem;
+    color: #d1d5db;
+    font-size: 1.2rem;
+    line-height: 1.7;
+    text-align: center;
+    text-wrap: balance;
 }
 .hover\:bg-\[\#3b5998\]\/90:hover {
   background-color: rgb(59 89 152 / 0.9);
