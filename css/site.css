@@ -1874,6 +1874,59 @@ html:has(.lightbox[open]) {
     color: #fff;
 }
 
+/* Contact email: a button, then the address and a copy button (partials/email.liquid, src/client/email.js) */
+.contact-text {
+    padding-bottom: 2rem;
+    color: #d1d5db;
+    font-size: 1.2rem;
+    line-height: 1.7;
+    text-wrap: balance;
+}
+.contact-text:lang(ja) {
+    word-break: auto-phrase;
+}
+.email {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 0.75rem;
+}
+.email a {
+    display: block;
+    overflow-wrap: anywhere;
+}
+.email button {
+    padding: 0.25rem 0.75rem;
+    border: 2px solid #4b5563; /* gray-600, like the nav buttons */
+    border-radius: 0.5rem;
+    color: #d1d5db;
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+.email button:hover {
+    background: #4b5563;
+    color: #fff;
+}
+.email-big {
+    justify-content: center;
+    min-height: 3.25rem;
+}
+.email-big a {
+    color: #f8fafc;
+    font-size: 1.5rem;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+.email-big [data-email-show] {
+    padding: 0.7rem 1.25rem;
+    border-color: #f8fafc;
+    border-radius: 0.6rem;
+    background: #f8fafc;
+    color: #1c1917;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
 /* Thank-you page */
 .thanks-text {
     padding-top: 3rem;
