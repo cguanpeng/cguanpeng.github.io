@@ -22,8 +22,8 @@
   <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="alternate" type="application/atom+xml" title="Blog — Guanpeng Chen" href="/blog/feed.xml">
-  <link href="/fonts/noto.css?v=990963b3" rel="stylesheet">
-  <link href="/css/site.css?v=cc7ddebe" rel="stylesheet">
+  <link href="/fonts/noto.css?v=a7ccd4e4" rel="stylesheet">
+  <link href="/css/site.css?v=8a3b07fc" rel="stylesheet">
 </head>
 <body class="bg-stone-800 hover-pop">
 <div class="container py-16 px-4">
@@ -85,21 +85,26 @@
 </div>
 
 <main class="relative mx-auto min-h-[calc(100%-9rem)] max-w-3xl px-8">
-    <!--Posts-->
     <div class="container py-8 px-4">
         <hr class="bg-slate-50 border-1">
-        <div class="flex justify-left py-16 px-4">
+        <!--Tags-->
+        <nav class="tag-filter" aria-label="Tags">
+            <a class="tag" href="/blog" aria-current="true">All <span>2</span></a>
+            <a class="tag" href="/blog/tag/devlog/">Devlog <span>2</span></a>
+        </nav>
+        <!--Posts-->
+        <div class="flex justify-left pt-10 pb-16 px-4">
             <ol class="relative border-s border-gray-700">
                 <li class="ms-6">
     <div class="absolute w-6 h-6 rounded-full mt-3 -start-3 bg-gray-600"></div>
     <h3 class="flex items-center text-xl font-semibold text-slate-50"><a class="post-link" href="/blog/noah-brief-history/" style="text-decoration: none;">A Brief History of Noah's Dilemma So Far</a></h3>
-    <p class="py-2 mb-2 font-normal leading-none text-gray-400"><time>Jan 30, 2025</time> · 3 min read</p>
+    <p class="py-2 mb-2 font-normal leading-snug sm:leading-none text-gray-400"><time>Jan 30, 2025</time> · 3 min read <span class="whitespace-nowrap">· <a class="tag-link" href="/blog/tag/devlog/">Devlog</a></span></p>
 </li>
 
                 <li class="ms-6">
     <div class="absolute w-6 h-6 rounded-full mt-3 -start-3 bg-gray-600"></div>
     <h3 class="flex items-center text-xl font-semibold text-slate-50"><a class="post-link" href="/blog/devlog-dilemma/" style="text-decoration: none;">The Dilemma of Writing a Devlog</a></h3>
-    <p class="py-2 mb-2 font-normal leading-none text-gray-400"><time>Jan 29, 2025</time> · 2 min read</p>
+    <p class="py-2 mb-2 font-normal leading-snug sm:leading-none text-gray-400"><time>Jan 29, 2025</time> · 2 min read <span class="whitespace-nowrap">· <a class="tag-link" href="/blog/tag/devlog/">Devlog</a></span></p>
 </li>
 
             </ol>

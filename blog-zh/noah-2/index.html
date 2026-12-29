@@ -18,8 +18,8 @@
   <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="alternate" type="application/atom+xml" title="博客 — Guanpeng Chen" href="/blog-zh/feed.xml">
-  <link href="/fonts/noto.css?v=990963b3" rel="stylesheet">
-  <link href="/css/site.css?v=cc7ddebe" rel="stylesheet">
+  <link href="/fonts/noto.css?v=a7ccd4e4" rel="stylesheet">
+  <link href="/css/site.css?v=8a3b07fc" rel="stylesheet">
 </head>
 <body class="bg-stone-800 hover-pop">
 <div class="container py-16 px-4">
@@ -81,8 +81,8 @@
         <hr class="bg-slate-50 border-1">
         <div class="py-12 px-4">
             <h3 class="mb-1 text-3xl font-semibold text-slate-50">《诺亚的困境》开发日志#2：编程回顾</h3>
-            <p class="py-2 mb-2 text-lg font-normal leading-none text-gray-400"><time>Apr 15, 2025</time> · 阅读约 5 分钟</p>
-            <div class="text-slate-50 px-4 pb-4 pt-8">
+            <p class="py-2 mb-2 text-lg font-normal leading-snug sm:leading-none text-gray-400"><time>Apr 15, 2025</time> · 阅读约 5 分钟 <span class="whitespace-nowrap">· <a class="tag-link" href="/blog-zh/tag/%E5%BC%80%E5%8F%91%E6%97%A5%E5%BF%97/">开发日志</a></span></p>
+            <div class="break-words text-slate-50 px-4 pb-4 pt-8">
                 <p>在上一篇开发日志的结尾我说争取4月更新下一篇，没想到我真的4月更新下一篇了，只不过是2025年的4月…… 好吧，距离上一篇开发日志已经过去了整整一年，可以说是在<a href="https://store.steampowered.com/app/2775160/">《诺亚的困境》</a>所有内容做完以后我才终于有了时间继续写，也可以说是因为在开发的过程中，迭代的速度非常快以至于没法在途中停下来总结任何东西——今天做出的决定，很可能第二天就会被推翻。总之，现在在游戏做完后发售前的这一小段时间里，我将会趁热打铁，尝试把《诺亚》的开发日志系列补完。
 <br><br>
 第二篇开发日志首先想聊聊编程方面。在制作《诺亚》的过程中，并没有遇到什么值得拿出来单独说的技术上的挑战，所以这篇文章将会从一个宏观角度来进行编程上的总结与回顾。
@@ -180,7 +180,7 @@
         <nav class="grid gap-6 sm:grid-cols-2 px-4 pt-10" aria-label="博客">
             <a class="post-nav" href="/blog-zh/year-2024/">
                 <span class="text-sm text-gray-400">← 上一篇</span>
-                <span class="text-slate-50">2024年终总结：追梦如耕种</span>
+                <span class="text-slate-50">2024：追梦如耕种</span>
             </a>
             <a class="post-nav sm:text-right sm:items-end" href="/blog-zh/noah-3/">
                 <span class="text-sm text-gray-400">下一篇 →</span>
@@ -211,12 +211,12 @@
     <div class="shots" data-shots="">
         <div class="shots-track" data-track="">
             <div class="games-page">
-                <a class="media-pop" href="/zh/dying-in-the-sun/"><img src="/img/IF-OKxtAVc-400.webp" alt="军训" loading="lazy" decoding="async" class="w-full aspect-video object-cover rounded-lg drop-shadow-lg" width="800" height="450" srcset="/img/IF-OKxtAVc-400.webp 400w, /img/IF-OKxtAVc-800.webp 800w" sizes="(min-width: 768px) 312px, calc(50vw - 72px)"></a>
-                <a class="media-pop" href="/zh/in-search-of-the-ice-pop/"><img src="/img/IwgyBM1NpB-400.webp" alt="冰棒" loading="lazy" decoding="async" class="w-full aspect-video object-cover rounded-lg drop-shadow-lg" width="800" height="450" srcset="/img/IwgyBM1NpB-400.webp 400w, /img/IwgyBM1NpB-800.webp 800w" sizes="(min-width: 768px) 312px, calc(50vw - 72px)"></a>
+                <a class="media-pop" href="/zh/dying-in-the-sun/"><img src="/img/__q5zX7Lxg-400.webp" alt="军训" loading="lazy" decoding="async" class="w-full aspect-video object-cover rounded-lg drop-shadow-lg" width="800" height="450" srcset="/img/__q5zX7Lxg-400.webp 400w, /img/__q5zX7Lxg-800.webp 800w" sizes="(min-width: 768px) 312px, calc(50vw - 72px)"></a>
+                <a class="media-pop" href="/zh/in-search-of-the-ice-pop/"><img src="/img/7mDRrfrqUf-400.webp" alt="冰棒" loading="lazy" decoding="async" class="w-full aspect-video object-cover rounded-lg drop-shadow-lg" width="800" height="450" srcset="/img/7mDRrfrqUf-400.webp 400w, /img/7mDRrfrqUf-800.webp 800w" sizes="(min-width: 768px) 312px, calc(50vw - 72px)"></a>
             </div>
             <div class="games-page">
-                <a class="media-pop" href="/zh/noahs-dilemma/"><img src="/img/y5lEXIWA7z-400.webp" alt="诺亚的困境" loading="lazy" decoding="async" class="w-full aspect-video object-cover rounded-lg drop-shadow-lg" width="800" height="450" srcset="/img/y5lEXIWA7z-400.webp 400w, /img/y5lEXIWA7z-800.webp 800w" sizes="(min-width: 768px) 312px, calc(50vw - 72px)"></a>
-                <a class="media-pop" href="/zh/booth/"><img src="/img/DPw1eqc9oj-400.webp" alt="空箱" loading="lazy" decoding="async" class="w-full aspect-video object-cover rounded-lg drop-shadow-lg" width="800" height="450" srcset="/img/DPw1eqc9oj-400.webp 400w, /img/DPw1eqc9oj-800.webp 800w" sizes="(min-width: 768px) 312px, calc(50vw - 72px)"></a>
+                <a class="media-pop" href="/zh/noahs-dilemma/"><img src="/img/09nRjhyTeN-400.webp" alt="诺亚的困境" loading="lazy" decoding="async" class="w-full aspect-video object-cover rounded-lg drop-shadow-lg" width="800" height="450" srcset="/img/09nRjhyTeN-400.webp 400w, /img/09nRjhyTeN-800.webp 800w" sizes="(min-width: 768px) 312px, calc(50vw - 72px)"></a>
+                <a class="media-pop" href="/zh/booth/"><img src="/img/_12M1RvtRG-400.webp" alt="空箱" loading="lazy" decoding="async" class="w-full aspect-video object-cover rounded-lg drop-shadow-lg" width="800" height="450" srcset="/img/_12M1RvtRG-400.webp 400w, /img/_12M1RvtRG-800.webp 800w" sizes="(min-width: 768px) 312px, calc(50vw - 72px)"></a>
             </div>
         </div>
         <button type="button" class="shots-arrow shots-prev" data-prev="" aria-label="上一页游戏" hidden="">

@@ -759,6 +759,12 @@ video {
 .overflow-hidden {
   overflow: hidden;
 }
+.whitespace-nowrap {
+  white-space: nowrap;
+}
+.break-words {
+  overflow-wrap: break-word;
+}
 .rounded-full {
   border-radius: 9999px;
 }
@@ -868,6 +874,9 @@ video {
 .pb-10 {
   padding-bottom: 2.5rem;
 }
+.pb-16 {
+  padding-bottom: 4rem;
+}
 .pb-2 {
   padding-bottom: 0.5rem;
 }
@@ -961,6 +970,9 @@ video {
 }
 .leading-none {
   line-height: 1;
+}
+.leading-snug {
+  line-height: 1.375;
 }
 .tracking-widest {
   letter-spacing: 0.1em;
@@ -1183,6 +1195,56 @@ video {
 }
 .status-badge.is-released span {
     background: #34d399; /* emerald-400 */
+}
+
+/* Blog: tag filter above the list, page links below it (pages/blog.liquid). */
+.tag-filter,
+.pager {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    padding: 2.5rem 1rem 0;
+}
+.pager {
+    justify-content: center;
+    padding: 0 1rem 3rem;
+}
+.tag,
+.pager a {
+    padding: 0.3rem 0.9rem;
+    border: 1px solid #4b5563; /* gray-600 */
+    border-radius: 9999px;
+    color: #d1d5db; /* gray-300 */
+    font-size: 0.95rem;
+    line-height: 1.5;
+    text-decoration: none;
+}
+.tag span {
+    margin-left: 0.2rem;
+    color: #9ca3af; /* gray-400 */
+    font-size: 0.85em;
+}
+:is(.tag, .pager a):hover {
+    background: rgb(75 85 99 / 0.35);
+}
+:is(.tag, .pager a)[aria-current] {
+    border-color: #f8fafc; /* slate-50 */
+    background: #f8fafc;
+    color: #292524; /* stone-800 */
+}
+.tag[aria-current] span {
+    color: #57534e; /* stone-600 */
+}
+/* A post's own tags, after its date and reading time. */
+.tag-link {
+    display: inline-block;
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-color: #4b5563;
+    text-underline-offset: 0.25em;
+}
+.tag-link:hover {
+    color: #f8fafc;
 }
 
 /* Previous/next links at the end of a post (layouts/post.liquid). */
@@ -1965,6 +2027,10 @@ html:has(.lightbox[open]) {
 
   .sm\:text-right {
     text-align: right;
+  }
+
+  .sm\:leading-none {
+    line-height: 1;
   }
 }
 @media (min-width: 768px) {
