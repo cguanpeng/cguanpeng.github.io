@@ -1,6 +1,7 @@
 // Games page: screenshot pages (swipe, mouse drag, arrows), enlarged screenshots, and trailers
 // played from the key art. Markup: src/_includes/partials/game-entry.liquid and src/pages/games.liquid.
-// The same pager turns the pages of "My games" at the end of blog posts (partials/game-strip.liquid).
+// The same pager turns the pages of "My games" at the end of blog posts (partials/game-strip.liquid) and
+// a post's picture cards (partials/cards.liquid).
 // Styles: the "Games page media" section of src/styles/site.css.
 (() => {
   const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -16,6 +17,7 @@
     const pages = [...track.children];
     const prev = box.querySelector("[data-prev]");
     const next = box.querySelector("[data-next]");
+    const count = box.parentElement.querySelector("[data-page]"); // "3 / 9" under picture cards
     if (pages.length < 2) continue;
 
     const pageWidth = () => pages[1].offsetLeft - pages[0].offsetLeft;
@@ -24,6 +26,7 @@
     // The right arrow is always there: on the last page it goes back to the first.
     const updateArrows = (i = target ?? current()) => {
       prev.hidden = i <= 0;
+      if (count) count.textContent = Math.max(0, Math.min(pages.length - 1, i)) + 1;
     };
     const goTo = (i) => {
       target = Math.max(0, Math.min(pages.length - 1, i));
@@ -108,8 +111,9 @@
   let busy = false;
 
   // A "reasonable window size": up to 90% of the width and 85% of the height, keeping the image's shape.
+  // Upright pictures use a phone's full width: they already nearly fill it on the page.
   const targetRect = () => {
-    let width = Math.min(innerWidth * 0.9, 1600);
+    let width = Math.min(innerWidth * (ratio < 1 && innerWidth < 640 ? 1 : 0.9), 1600);
     let height = width / ratio;
     if (height > innerHeight * 0.85) {
       height = innerHeight * 0.85;

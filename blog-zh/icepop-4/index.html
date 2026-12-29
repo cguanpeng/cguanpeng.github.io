@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <title>《冰棒》开发日志 第4期</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="5月初的展会结束后，久违地进入了很好的创作状态，所以这个月进度喜人，剧情已经写到了中盘的关键情节。愿望单也快破千了，于是夏天的demo发布几乎确定了，只是还没想好demo要放出多少内容。希望下个月能保持这个势…">
+  <link rel="canonical" href="https://cguanpeng.com/blog-zh/icepop-4/">
+  <meta property="og:site_name" content="Guanpeng Chen">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:url" content="https://cguanpeng.com/blog-zh/icepop-4/">
+  <meta property="og:title" content="《冰棒》开发日志 第4期">
+  <meta property="og:description" content="5月初的展会结束后，久违地进入了很好的创作状态，所以这个月进度喜人，剧情已经写到了中盘的关键情节。愿望单也快破千了，于是夏天的demo发布几乎确定了，只是还没想好demo要放出多少内容。希望下个月能保持这个势…">
+  <meta property="og:image" content="https://cguanpeng.com/img/Nyf8_caYSm-1200.jpeg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="alternate" type="application/atom+xml" title="博客 — Guanpeng Chen" href="/blog-zh/feed.xml">
+  <link href="/fonts/noto.css?v=01f8d111" rel="stylesheet">
+  <link href="/css/site.css?v=11b4945f" rel="stylesheet">
+</head>
+<body class="bg-stone-800 hover-pop">
+<div class="container py-16 px-4">
+  <h1 class="text-5xl font-bold text-center text-slate-50">
+    Blog by Guanpeng Chen
+  </h1>
+</div>
+
+
+<!--Social Icons-->
+<div class="container">
+    <div class="social-links flex justify-center space-x-4">
+        <!--X-->
+        <a href="https://x.com/cguanpeng" target="_blank">
+            <img class="size-8" src="/images/x.png" alt="X">
+        </a>
+        <!--Douban-->
+        <a href="https://www.douban.com/people/cevia/" target="_blank">
+            <img class="size-8" src="/images/douban.png" alt="Douban">
+        </a>
+        <!--Mastodon-->
+        <a href="https://mstdn.jp/@undercurrent" target="_blank">
+            <img class="size-8" src="/images/mastodon.png" alt="Mastodon">
+        </a>
+        <!--YouTube-->
+        <a href="https://www.youtube.com/@cguanpeng" target="_blank">
+            <img class="size-8" src="/images/youtube.png" alt="YouTube">
+        </a>
+        <!--Steam-->
+        <a href="https://store.steampowered.com/developer/cguanpeng" target="_blank">
+            <img class="size-8" src="/images/steam.png" alt="Steam">
+        </a>
+        <!--itch-->
+        <a href="https://undercurrent.itch.io/" target="_blank">
+            <img class="size-8" src="/images/itch.png" alt="itch">
+        </a>
+    </div>
+</div>
+
+
+<!--Nav Buttons-->
+<div class="flex justify-center pt-8">
+    <a href="/zh" class="inline-block no-underline text-gray-400 hover:text-white border-2 border-gray-600 hover:bg-gray-600 font-medium rounded-lg text-sm px-5 py-2.5 text-center me-2 mb-2">
+    游戏
+</a>
+
+    <a href="/blog-zh" class="inline-block no-underline text-gray-400 hover:text-white border-2 border-gray-600 hover:bg-gray-600 font-medium rounded-lg text-sm px-5 py-2.5 text-center me-2 mb-2">
+    博客
+</a>
+
+    <a href="/zh/contact" class="inline-block no-underline text-gray-400 hover:text-white border-2 border-gray-600 hover:bg-gray-600 font-medium rounded-lg text-sm px-5 py-2.5 text-center me-2 mb-2">
+    联系
+</a>
+
+</div>
+
+<main class="relative mx-auto min-h-[calc(100%-9rem)] max-w-3xl px-8">
+    <div class="container py-8 px-4">
+        <hr class="bg-slate-50 border-1">
+        <div class="py-12 px-4">
+            <h3 class="mb-1 text-3xl font-semibold text-slate-50">《冰棒》开发日志 第4期</h3>
+            <p class="py-2 mb-2 text-lg font-normal leading-snug sm:leading-none text-gray-400"><time>May 31, 2026</time> · 阅读约 2 分钟 <span class="whitespace-nowrap">· <a class="tag-link" href="/blog-zh/tag/%E5%BC%80%E5%8F%91%E6%97%A5%E5%BF%97/">开发日志</a></span> <span class="whitespace-nowrap">· <a class="tag-link" href="/blog-zh/tag/%E5%86%B0%E6%A3%92/">冰棒</a></span></p>
+            <div class="break-words text-slate-50 px-4 pb-4 pt-8">
+                <div class="cards">
+    <div class="shots" data-shots="">
+        <div class="shots-track" data-track="">
+            <button type="button" class="media-pop shot card" data-zoom=""><img src="/img/wHDCNCmcvl-480.webp" alt="《冰棒》开发日志 第4期，第 1 张，共 9 张" loading="eager" decoding="async" class="w-full h-auto rounded-lg drop-shadow-lg" width="960" height="1280" srcset="/img/wHDCNCmcvl-480.webp 480w, /img/wHDCNCmcvl-960.webp 960w" sizes="(min-width: 640px) 448px, calc(100vw - 48px)"></button>
+            <button type="button" class="media-pop shot card" data-zoom=""><img src="/img/_WGzs98i0C-480.webp" alt="《冰棒》开发日志 第4期，第 2 张，共 9 张" loading="lazy" decoding="async" class="w-full h-auto rounded-lg drop-shadow-lg" width="960" height="1280" srcset="/img/_WGzs98i0C-480.webp 480w, /img/_WGzs98i0C-960.webp 960w" sizes="(min-width: 640px) 448px, calc(100vw - 48px)"></button>
+            <button type="button" class="media-pop shot card" data-zoom=""><img src="/img/WaVaQKow9O-480.webp" alt="《冰棒》开发日志 第4期，第 3 张，共 9 张" loading="lazy" decoding="async" class="w-full h-auto rounded-lg drop-shadow-lg" width="960" height="1280" srcset="/img/WaVaQKow9O-480.webp 480w, /img/WaVaQKow9O-960.webp 960w" sizes="(min-width: 640px) 448px, calc(100vw - 48px)"></button>
+            <button type="button" class="media-pop shot card" data-zoom=""><img src="/img/yZC0vzADyl-480.webp" alt="《冰棒》开发日志 第4期，第 4 张，共 9 张" loading="lazy" decoding="async" class="w-full h-auto rounded-lg drop-shadow-lg" width="960" height="1280" srcset="/img/yZC0vzADyl-480.webp 480w, /img/yZC0vzADyl-960.webp 960w" sizes="(min-width: 640px) 448px, calc(100vw - 48px)"></button>
+            <button type="button" class="media-pop shot card" data-zoom=""><img src="/img/18_mvwMbQV-480.webp" alt="《冰棒》开发日志 第4期，第 5 张，共 9 张" loading="lazy" decoding="async" class="w-full h-auto rounded-lg drop-shadow-lg" width="960" height="1280" srcset="/img/18_mvwMbQV-480.webp 480w, /img/18_mvwMbQV-960.webp 960w" sizes="(min-width: 640px) 448px, calc(100vw - 48px)"></button>
+            <button type="button" class="media-pop shot card" data-zoom=""><img src="/img/09fVh1fmW--480.webp" alt="《冰棒》开发日志 第4期，第 6 张，共 9 张" loading="lazy" decoding="async" class="w-full h-auto rounded-lg drop-shadow-lg" width="960" height="1280" srcset="/img/09fVh1fmW--480.webp 480w, /img/09fVh1fmW--960.webp 960w" sizes="(min-width: 640px) 448px, calc(100vw - 48px)"></button>
+            <button type="button" class="media-pop shot card" data-zoom=""><img src="/img/w33zXNVRRJ-480.webp" alt="《冰棒》开发日志 第4期，第 7 张，共 9 张" loading="lazy" decoding="async" class="w-full h-auto rounded-lg drop-shadow-lg" width="960" height="1280" srcset="/img/w33zXNVRRJ-480.webp 480w, /img/w33zXNVRRJ-960.webp 960w" sizes="(min-width: 640px) 448px, calc(100vw - 48px)"></button>
+            <button type="button" class="media-pop shot card" data-zoom=""><img src="/img/QIrJ5BASl_-480.webp" alt="《冰棒》开发日志 第4期，第 8 张，共 9 张" loading="lazy" decoding="async" class="w-full h-auto rounded-lg drop-shadow-lg" width="960" height="1280" srcset="/img/QIrJ5BASl_-480.webp 480w, /img/QIrJ5BASl_-960.webp 960w" sizes="(min-width: 640px) 448px, calc(100vw - 48px)"></button>
+            <button type="button" class="media-pop shot card" data-zoom=""><img src="/img/CntEqDYaNV-480.webp" alt="《冰棒》开发日志 第4期，第 9 张，共 9 张" loading="lazy" decoding="async" class="w-full h-auto rounded-lg drop-shadow-lg" width="960" height="1280" srcset="/img/CntEqDYaNV-480.webp 480w, /img/CntEqDYaNV-960.webp 960w" sizes="(min-width: 640px) 448px, calc(100vw - 48px)"></button>
+        </div>
+        <button type="button" class="shots-arrow shots-prev" data-prev="" aria-label="上一张" hidden="">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 6 8.5 12l6 6"></path></svg>
+        </button>
+        <button type="button" class="shots-arrow shots-next" data-next="" aria-label="下一张">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 6l6 6-6 6"></path></svg>
+        </button>
+    </div>
+    <p class="cards-count"><span data-page="">1</span> / 9</p>
+    <div class="cta-row">
+        
+<a class="cta-steam" href="https://store.steampowered.com/app/2775540/?utm_source=cguanpeng.com&utm_campaign=blog_post&utm_content=zh" target="_blank">
+    <img src="/images/steam.png" alt="">加入 Steam 愿望单
+</a>
+
+    </div>
+</div>
+<dialog class="lightbox" data-lightbox="">
+  <div class="lightbox-frame" data-frame=""></div>
+  <button type="button" class="lightbox-close" data-close="" aria-label="关闭">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"></path></svg>
+  </button>
+</dialog>
+<script src="/js/games.js?v=59e82946" defer=""></script>
+
+
+                <details class="cards-text">
+                    <summary>文字版</summary>
+                    <h2>开发汇报</h2>
+<ul>
+<li>出展（Tokyo Game Dungeon 12）</li>
+<li>上线Taptap预约页面</li>
+<li>完成《冰棒》第5幕~第6幕的剧本和实装</li>
+<li>完成《冰棒》互动环节 x 4</li>
+<li>绘制《冰棒》美术素材（背景 x 4，杂项若干）</li>
+<li>自家制视觉小说框架通用功能若干</li>
+</ul>
+<p>5月初的展会结束后，久违地进入了很好的创作状态，所以这个月进度喜人，剧情已经写到了中盘的关键情节。愿望单也快破千了，于是夏天的demo发布几乎确定了，只是还没想好demo要放出多少内容。希望下个月能保持这个势头吧！</p>
+<h2>整体进度</h2>
+<ul>
+<li>剧本：40%（+10%）</li>
+<li>美术：35%（+10%）</li>
+<li>程序：60%（+10%）</li>
+<li>音效：20%（+5%）</li>
+<li>音乐：0%</li>
+<li>测试：20%（+10%）</li>
+<li>翻译：10%</li>
+</ul>
+<h2>图片新闻</h2>
+<ul>
+<li>5月初的东京独立游戏小展，准备已久的物料都用上了，虽然看上去还是朴素，但这种感觉意外地和游戏很搭。本以为这种视觉小说不太适合展会，但试玩的玩家几乎没断过，传单也快发完了。很值得了！</li>
+<li>给我留下了深刻印象的玩家之一：两位哥们。我万万没想到居然有人会和朋友在展会上一起玩《冰棒》，而且不是随便玩玩那种。两位哥一边玩一边轻声交流，这种能一起玩视觉小说的朋友，让我慕了。</li>
+<li>给我留下了深刻印象的玩家之二：一对高中生情侣。我只准备了一个耳机，结果他们居然选择一个人听声音一个人拿鼠标操控。都说人不可能同时拥有青春和对青春的感受，我看着他们，感叹青春真好。</li>
+<li>在展会上特意观察了玩家会选择什么性别的主角。出乎意料的是90%的女玩家都选择了男性主角，我询问理由，她们说感觉这个房间/这个故事更像是男性的。相反，也有男玩家选择了女性主角。</li>
+<li>为这次展会专门绘制的明信片插画，明信片是给加了愿望单的玩家准备的免费礼物。背景是广州的城中村。</li>
+<li>为冰棒开通了Taptap的预约页面，没想到刚开就有了那么多预约，果然手机市场还是很大的。想在手机上玩到《冰棒》的朋友，赶紧去点个预约吧！</li>
+</ul>
+
+                </details>
+            </div>
+        </div>
+        <hr class="bg-slate-50 border-1">
+        <nav class="grid gap-6 sm:grid-cols-2 px-4 pt-10" aria-label="博客">
+            <a class="post-nav" href="/blog-zh/icepop-3/">
+                <span class="text-sm text-gray-400">← 上一篇</span>
+                <span class="text-slate-50">《冰棒》开发日志 第3期</span>
+            </a>
+            <a class="post-nav sm:text-right sm:items-end" href="/blog-zh/icepop-5/">
+                <span class="text-sm text-gray-400">下一篇 →</span>
+                <span class="text-slate-50">《冰棒》开发日志 第5期</span>
+            </a>
+        </nav>
+        <!--Mailing list-->
+        <div class="px-4 pt-14">
+        <section class="signup" aria-labelledby="signup-title">
+    <h2 id="signup-title">《冰棒》发售时，给我发邮件</h2>
+    <p>只有在新游戏发售、公布，或推出试玩版时，您才会收到邮件。除此之外绝不打扰。</p>
+    <form action="https://app.kit.com/forms/10337542/subscriptions" method="post" data-signup="" data-sending="正在提交…" data-done="还差一步：请查收邮件，点击其中的链接确认订阅。" data-invalid="这个邮箱地址好像不太对。" data-failed="出了点问题，请稍后再试。">
+        <input type="email" name="email_address" required="" autocomplete="email" placeholder="邮箱地址" aria-label="邮箱地址">
+        <button type="submit">订阅</button>
+    </form>
+    <p class="signup-status" data-status="" role="status" aria-live="polite"></p>
+    <p class="signup-small">随时可以退订。
+    </p>
+</section>
+<script src="/js/signup.js?v=376a38d1" defer=""></script>
+
+        </div>
+
+        <!--My games: every game's key art, 2 per page-->
+        <div class="px-4 pb-6">
+        <section class="game-section game-strip">
+    <h2 class="text-slate-50">我的游戏</h2>
+    <div class="shots" data-shots="">
+        <div class="shots-track" data-track="">
+            <div class="games-page">
+                <a class="media-pop" href="/zh/dying-in-the-sun/"><img src="/img/__q5zX7Lxg-400.webp" alt="军训" loading="lazy" decoding="async" class="w-full aspect-video object-cover rounded-lg drop-shadow-lg" width="800" height="450" srcset="/img/__q5zX7Lxg-400.webp 400w, /img/__q5zX7Lxg-800.webp 800w" sizes="(min-width: 768px) 312px, calc(50vw - 72px)"></a>
+                <a class="media-pop" href="/zh/in-search-of-the-ice-pop/"><img src="/img/7mDRrfrqUf-400.webp" alt="冰棒" loading="lazy" decoding="async" class="w-full aspect-video object-cover rounded-lg drop-shadow-lg" width="800" height="450" srcset="/img/7mDRrfrqUf-400.webp 400w, /img/7mDRrfrqUf-800.webp 800w" sizes="(min-width: 768px) 312px, calc(50vw - 72px)"></a>
+            </div>
+            <div class="games-page">
+                <a class="media-pop" href="/zh/noahs-dilemma/"><img src="/img/09nRjhyTeN-400.webp" alt="诺亚的困境" loading="lazy" decoding="async" class="w-full aspect-video object-cover rounded-lg drop-shadow-lg" width="800" height="450" srcset="/img/09nRjhyTeN-400.webp 400w, /img/09nRjhyTeN-800.webp 800w" sizes="(min-width: 768px) 312px, calc(50vw - 72px)"></a>
+                <a class="media-pop" href="/zh/booth/"><img src="/img/_12M1RvtRG-400.webp" alt="空箱" loading="lazy" decoding="async" class="w-full aspect-video object-cover rounded-lg drop-shadow-lg" width="800" height="450" srcset="/img/_12M1RvtRG-400.webp 400w, /img/_12M1RvtRG-800.webp 800w" sizes="(min-width: 768px) 312px, calc(50vw - 72px)"></a>
+            </div>
+        </div>
+        <button type="button" class="shots-arrow shots-prev" data-prev="" aria-label="上一页游戏" hidden="">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 6 8.5 12l6 6"></path></svg>
+        </button>
+        <button type="button" class="shots-arrow shots-next" data-next="" aria-label="更多游戏">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 6l6 6-6 6"></path></svg>
+        </button>
+    </div>
+</section>
+
+        </div>
+    </div>
+</main>
+
+
+<footer class="footer">
+    <div class="container">
+        <p class="text-center pt-6 pb-2 text-base font-normal text-gray-500">
+            © 2016-2026 Guanpeng Chen. All rights reserved.
+        </p>
+        <!--Visit counter: invisible until the count arrives-->
+        <p class="flex justify-center items-center gap-1.5 pb-8 mb-4 text-sm text-gray-500" data-visits="" data-since="2026-12-01" data-other="{n} visits since December 2026" data-one="{n} visit since December 2026" style="visibility: hidden">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+            <span data-visits-text="">…</span>
+        </p>
+    </div>
+</footer>
+
+<!--Back to top: appears once the page is scrolled (src/client/top.js)-->
+<button type="button" class="to-top" data-to-top="" aria-label="返回顶部" title="返回顶部" hidden="">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 14.5l6-6 6 6"></path></svg>
+</button>
+<script src="/js/visits.js?v=32910e43" defer=""></script>
+<script src="/js/top.js?v=ef52831d" defer=""></script>
+<!--GoatCounter analytics (ignores localhost)-->
+<script data-goatcounter="https://cguanpeng.goatcounter.com/count" async="" src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

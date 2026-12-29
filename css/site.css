@@ -1845,6 +1845,57 @@ html:has(.lightbox[open]) {
     }
 }
 
+/* Picture cards at the top of a post (partials/cards.liquid): one card per page of the screenshot pager. */
+.cards {
+    max-width: 28rem; /* the card preset's sizes assume this (lib/images.js) */
+    margin: 0 auto;
+}
+.cards .shots {
+    margin-top: 0;
+}
+.cards .card {
+    flex: 0 0 100%;
+    scroll-snap-align: start;
+}
+.hover-pop .cards .card {
+    --pop-scale: 1.01;
+    --pop-turn: 0.25deg;
+}
+.cards-count {
+    padding-top: 1rem;
+    color: #9ca3af; /* gray-400 */
+    text-align: center;
+    font-variant-numeric: tabular-nums;
+}
+.cards .cta-row {
+    justify-content: center;
+    padding-top: 1rem;
+}
+.cards-text {
+    margin-top: 2.5rem;
+    padding: 0.75rem 1.25rem;
+    border: 1px solid #4b5563; /* gray-600 */
+    border-radius: 0.5rem;
+}
+.cards-text summary {
+    color: #d1d5db; /* gray-300 */
+    cursor: pointer;
+}
+.cards-text ul + p {
+    padding-top: 1rem;
+}
+.cards-text[open] {
+    padding-bottom: 1.5rem;
+}
+@media (max-width: 639px) {
+    .cards {
+        margin: 0 -3.5rem; /* out of the post's 5rem side padding: 24px from the screen's edges */
+    }
+    .cards-text {
+        margin-inline: -3.5rem;
+    }
+}
+
 /* Mailing list box */
 .signup {
     padding: 1.5rem;
